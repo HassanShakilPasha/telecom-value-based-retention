@@ -1,0 +1,1058 @@
+Customer ID,churned,churn_prob_raw,churn_prob,monthly_charge,top_driver,Gender,Age_Band,Married,Has_Dependents,Contract,Tenure in Months
+2369-UAPKZ,1,0.8762275,0.7297297,104.1,Contract,Male,30-50,No,0,Month-to-Month,5
+5380-XPJNZ,0,0.021551913,0.003937008,20.05,Device Protection Plan,Female,<30,No,0,One Year,38
+1215-VFYVK,0,0.56864053,0.3452381,48.25,Contract,Female,<30,No,0,Month-to-Month,4
+4223-BKEOR,0,0.16211592,0.125,64.85,Payment Method,Female,50+,No,0,One Year,21
+7665-NKLAV,0,0.007863091,0.003937008,40.65,Internet Type,Female,<30,Yes,1,Two Year,36
+5396-IZEPB,0,0.124107845,0.125,19.7,Contract,Male,30-50,No,0,Month-to-Month,9
+5016-IBERQ,0,0.7868028,0.6318195,84.25,Contract,Male,<30,Yes,0,Month-to-Month,23
+0929-PECLO,0,0.2703562,0.125,89.6,Online Backup,Female,50+,No,0,Two Year,63
+4312-GVYNH,0,0.027404742,0.003937008,49.85,Payment Method,Female,30-50,Yes,0,Two Year,70
+2485-ITVKB,1,0.9401517,0.8095238,35.1,Contract,Female,30-50,Yes,0,Month-to-Month,2
+4176-FXYBO,0,0.13183554,0.125,109.55,Monthly Charge,Male,30-50,Yes,0,Month-to-Month,54
+9256-JTBNZ,0,0.21998398,0.125,20.3,Contract,Female,30-50,No,0,Month-to-Month,11
+0794-YVSGE,0,0.00028869286,0.0,20.3,Payment Method,Male,<30,Yes,1,Two Year,72
+8565-CLBZW,1,0.9475672,0.8095238,89.85,Contract,Male,<30,No,0,Month-to-Month,24
+4489-SNOJF,1,0.042631738,0.003937008,72.25,Contract,Female,<30,Yes,1,Month-to-Month,35
+8215-NGSPE,0,0.0020384155,0.0,20.0,Streaming Movies,Female,50+,Yes,1,Two Year,42
+7876-AEHIG,0,0.2893783,0.125,60.15,Streaming TV,Female,30-50,No,0,One Year,51
+4607-CHPCA,1,0.5858534,0.3452381,90.4,Online Security,Male,50+,Yes,0,One Year,25
+6180-YBIQI,0,0.52499115,0.3,24.3,Contract,Male,30-50,No,0,Month-to-Month,5
+3523-QRQLL,1,0.7188894,0.3452381,69.5,Streaming Music,Female,<30,Yes,0,One Year,22
+9231-ZJYAM,1,0.92011446,0.8095238,78.85,Contract,Female,50+,No,0,Month-to-Month,4
+2982-IHMFT,1,0.9935215,1.0,74.45,Contract,Female,50+,No,0,Month-to-Month,1
+0734-OXWBT,0,0.55508626,0.3,70.7,Contract,Male,30-50,No,1,Month-to-Month,3
+6621-NRZAK,0,0.0009164574,0.0,20.0,Num_Internet_Addons,Female,30-50,Yes,1,Two Year,63
+5842-POCOP,1,0.91987854,0.8095238,88.9,Contract,Female,30-50,Yes,0,Month-to-Month,5
+1131-QQZEB,0,0.0025033273,0.0,23.95,Payment Method,Male,50+,Yes,0,Two Year,71
+6599-RCLCJ,1,0.88064426,0.7297297,109.55,Monthly Charge,Male,50+,Yes,0,Month-to-Month,47
+6582-PLFUU,0,0.0089576,0.003937008,19.55,Streaming TV,Male,30-50,Yes,1,Two Year,51
+1223-UNPKS,0,0.0022725696,0.0,20.05,Device Protection Plan,Male,50+,Yes,1,Two Year,20
+5271-DBYSJ,0,0.91102815,0.8095238,79.15,Contract,Male,50+,No,0,Month-to-Month,11
+1304-NECVQ,1,0.9383074,0.8095238,78.55,Contract,Female,50+,No,0,Month-to-Month,2
+8766-PAFNE,0,0.003237497,0.0,79.1,Streaming Music,Male,<30,Yes,0,Two Year,71
+3950-VPYJB,0,0.0017456191,0.0,59.6,Streaming Movies,Male,30-50,Yes,1,One Year,57
+6765-MBQNU,0,0.0094462875,0.003937008,26.0,Multiple Lines,Female,50+,Yes,0,One Year,26
+8651-ENBZX,1,0.60901,0.3452381,106.0,Monthly Charge,Female,50+,No,0,One Year,60
+2408-TZMJL,1,0.7711375,0.5185185,110.15,Monthly Charge,Male,30-50,Yes,0,One Year,59
+2400-XIWIO,0,0.010004419,0.003937008,90.1,Internet Type,Female,30-50,Yes,0,Two Year,71
+7421-ZLUPA,0,0.64052474,0.3452381,29.25,Contract,Female,50+,No,0,Month-to-Month,8
+9633-DENPU,0,0.057334073,0.11594203,58.6,Contract,Female,50+,Yes,0,Month-to-Month,47
+3982-JGSFD,0,0.05185148,0.003937008,20.35,Paperless Billing,Male,30-50,No,0,One Year,36
+2856-NNASM,1,0.90246385,0.75,89.55,Contract,Male,50+,No,0,Month-to-Month,43
+3823-KYNQY,0,0.055765804,0.003937008,24.95,Multiple Lines,Male,50+,No,0,One Year,12
+6695-FRVEC,0,0.16861576,0.125,60.4,Paperless Billing,Male,50+,Yes,0,Two Year,67
+1536-YHDOE,0,0.002925555,0.0,62.1,Internet Type,Male,50+,Yes,1,One Year,17
+5299-SJCZT,1,0.9353678,0.8095238,101.55,Contract,Male,50+,No,0,Month-to-Month,3
+2568-BRGYX,1,0.83452845,0.64,70.2,Contract,Male,30-50,No,0,Month-to-Month,4
+1269-FOYWN,0,0.004704756,0.0,20.0,Payment Method,Male,<30,Yes,1,One Year,44
+5699-BNCAS,0,0.010042195,0.003937008,24.65,Paperless Billing,Male,50+,No,0,Two Year,71
+8709-KRDVL,0,0.64620805,0.3452381,100.0,Contract,Female,30-50,No,0,Month-to-Month,33
+0052-DCKON,0,0.012224705,0.003937008,0.0,Streaming Music,Male,<30,Yes,0,One Year,66
+4770-UEZOX,0,0.8478407,0.64,74.75,Contract,Male,<30,No,0,Month-to-Month,2
+8610-WFCJF,1,0.5869784,0.3452381,95.6,Contract,Female,50+,Yes,0,Month-to-Month,49
+7021-XSNYE,0,0.06752741,0.11594203,49.65,Streaming Music,Male,30-50,Yes,1,Two Year,7
+8945-GRKHX,1,0.9324648,0.8095238,78.65,Contract,Female,30-50,No,0,Month-to-Month,1
+7013-PSXHK,0,0.35584787,0.2857143,80.75,Online Security,Female,30-50,No,0,One Year,40
+9415-TPKRV,0,0.34204352,0.2857143,55.75,Contract,Female,50+,Yes,1,Month-to-Month,8
+1091-SOZGA,0,0.72933376,0.3452381,99.8,Monthly Charge,Female,<30,Yes,0,One Year,56
+1810-MVMAI,0,0.026923237,0.003937008,67.6,Contract,Male,30-50,Yes,1,Month-to-Month,30
+3070-DVEYC,1,0.8633581,0.64,73.75,Contract,Male,50+,No,0,Month-to-Month,7
+3620-EHIMZ,0,0.0065906425,0.003937008,19.35,Internet Service,Female,30-50,Yes,1,Two Year,52
+1580-BMCMR,0,0.79923993,0.64,87.3,Contract,Male,50+,No,0,Month-to-Month,19
+7175-NTIXE,0,0.44636843,0.3,76.15,Contract,Female,<30,No,0,Month-to-Month,25
+8969-PRHFK,0,0.04868368,0.003937008,19.65,Device Protection Plan,Male,30-50,No,0,One Year,18
+1591-XWLGB,0,0.0013099499,0.0,19.85,Internet Service,Female,30-50,Yes,0,Two Year,71
+2606-PKWJB,0,0.020750176,0.003937008,40.25,Internet Type,Male,50+,No,1,One Year,40
+8259-NFJTV,0,0.027259048,0.003937008,34.65,Contract,Female,30-50,Yes,1,Month-to-Month,7
+8285-ABVLB,0,0.013850011,0.003937008,19.85,Device Protection Plan,Female,30-50,Yes,0,Two Year,70
+3354-OADJP,0,0.14507627,0.125,54.25,Payment Method,Female,30-50,No,0,One Year,8
+1078-TDCRN,0,0.20369484,0.125,30.75,Contract,Female,50+,Yes,0,Month-to-Month,3
+3932-IJWDZ,0,0.60167915,0.3452381,103.65,Monthly Charge,Male,50+,No,0,Month-to-Month,45
+8216-AZUUZ,0,0.018042944,0.003937008,100.4,Monthly Charge,Female,30-50,Yes,1,Two Year,42
+4468-KAZHE,0,0.6098693,0.3452381,60.0,Online Security,Female,50+,Yes,0,One Year,20
+1035-IPQPU,0,0.25657696,0.125,103.5,Contract,Female,50+,Yes,0,Month-to-Month,63
+7450-NWRTR,1,0.98905677,1.0,99.45,Contract,Male,50+,No,0,Month-to-Month,12
+6022-KOUQO,0,0.21497613,0.125,29.05,Contract,Female,50+,Yes,1,Month-to-Month,2
+6925-BAYGL,0,0.16106218,0.125,25.1,Multiple Lines,Female,50+,Yes,0,Two Year,53
+1122-YJBCS,0,0.012276062,0.003937008,53.65,Premium Tech Support,Male,30-50,Yes,0,One Year,69
+0743-HRVFF,0,0.03565217,0.003937008,56.15,Streaming Music,Female,30-50,Yes,1,One Year,51
+9391-TTOYH,0,0.18996312,0.125,19.5,Contract,Female,30-50,No,0,Month-to-Month,23
+6766-HFKLA,0,0.01345375,0.003937008,103.2,Monthly Charge,Female,50+,Yes,0,Two Year,56
+3763-GCZHZ,1,0.7950161,0.64,104.05,Monthly Charge,Male,<30,Yes,0,One Year,66
+3091-FYHKI,1,0.8641785,0.64,35.45,Contract,Male,50+,No,0,Month-to-Month,1
+0970-QXPXW,0,0.36067104,0.2857143,19.65,Contract,Female,<30,No,0,Month-to-Month,1
+2240-HSJQD,0,0.25457835,0.125,81.85,Contract,Male,30-50,No,1,Month-to-Month,38
+0237-YFUTL,0,0.36395702,0.2857143,109.65,Monthly Charge,Female,50+,Yes,0,Month-to-Month,50
+0506-YLVKJ,0,0.012609207,0.003937008,20.2,Paperless Billing,Male,50+,Yes,1,Two Year,46
+2796-NNUFI,0,0.08705835,0.11594203,19.95,Paperless Billing,Female,50+,Yes,0,Two Year,46
+2144-BFDSO,0,0.86572796,0.64,108.75,Contract,Female,50+,Yes,0,Month-to-Month,50
+0704-VCUMB,0,0.10048944,0.125,20.25,Num_Internet_Addons,Female,50+,Yes,0,Two Year,61
+2484-DGXPZ,1,0.32435152,0.2857143,19.55,Contract,Female,30-50,Yes,0,Month-to-Month,31
+5701-GUXDC,0,0.07396496,0.11594203,35.4,Premium Tech Support,Female,<30,Yes,0,One Year,26
+9904-EHEVJ,0,0.0036625164,0.0,91.35,Online Security,Female,50+,Yes,1,One Year,32
+8314-HTWVE,0,0.011173531,0.003937008,19.85,Offer,Female,30-50,Yes,1,Two Year,7
+6595-COKXZ,1,0.91104907,0.8095238,44.45,Contract,Female,50+,No,0,Month-to-Month,1
+0613-WUXUM,0,0.010747064,0.003937008,19.2,Paperless Billing,Female,30-50,Yes,1,Two Year,70
+4832-VRBMR,0,0.5644179,0.3452381,103.15,Monthly Charge,Male,50+,Yes,0,One Year,65
+7279-BUYWN,1,0.8562878,0.64,113.2,Contract,Female,50+,No,0,Month-to-Month,41
+7995-ZHHNZ,0,0.16574381,0.125,0.0,Premium Tech Support,Male,50+,Yes,0,One Year,42
+0877-SDMBN,1,0.76435876,0.5185185,103.95,Monthly Charge,Female,<30,No,0,One Year,54
+4072-IPYLT,0,0.015767695,0.003937008,51.05,Contract,Female,30-50,Yes,1,Month-to-Month,36
+8731-WBBMB,0,0.29204282,0.16502757,81.9,Contract,Female,<30,Yes,0,Month-to-Month,26
+3890-RTCMS,0,0.1697028,0.125,49.45,Contract,Male,<30,No,0,Month-to-Month,16
+5804-JMYIO,0,0.0018818312,0.0,19.75,Num_Internet_Addons,Female,30-50,Yes,1,Two Year,39
+8837-VVWLQ,1,0.71058244,0.3452381,84.95,Contract,Female,30-50,No,0,Month-to-Month,8
+4588-YBNIB,1,0.44684154,0.3,19.6,Contract,Female,<30,No,0,Month-to-Month,1
+6344-SFJVH,0,0.31906113,0.2857143,24.9,Contract,Female,30-50,No,0,Month-to-Month,20
+6377-KSLXC,0,0.16085733,0.125,19.95,Contract,Male,30-50,No,0,Month-to-Month,5
+6705-LXORM,0,0.6959168,0.3452381,70.05,Online Security,Female,50+,Yes,0,One Year,5
+7820-ZYGNY,0,0.11836848,0.125,90.45,Online Security,Male,30-50,No,0,One Year,63
+2615-YVMYX,0,0.09165586,0.11594203,107.5,Contract,Male,50+,Yes,0,Month-to-Month,71
+8146-QQKZH,0,0.032384135,0.003937008,81.85,Streaming Music,Female,<30,Yes,0,Two Year,71
+4816-LXZYW,1,0.4908747,0.3,0.0,Contract,Female,50+,No,0,Month-to-Month,23
+3669-OYSJI,1,0.5780378,0.3452381,46.2,Contract,Male,30-50,No,0,Month-to-Month,1
+8696-JKZNU,1,0.90266883,0.75,76.25,Contract,Female,50+,No,0,Month-to-Month,37
+3508-VLHCZ,0,0.0015818661,0.0,90.55,Internet Type,Female,30-50,Yes,1,Two Year,71
+6386-SZZKH,1,0.75934625,0.5185185,107.95,Monthly Charge,Female,30-50,Yes,0,Two Year,49
+0842-IWYCP,0,0.15943548,0.125,44.95,Contract,Female,<30,No,0,Month-to-Month,46
+3223-DWFIO,0,0.065638945,0.11594203,69.35,Online Security,Male,50+,No,0,Two Year,4
+9700-ISPUP,0,0.36381578,0.2857143,65.5,Contract,Female,50+,Yes,1,Month-to-Month,10
+0203-HHYIJ,1,0.07529313,0.11594203,25.3,Payment Method,Male,50+,No,0,One Year,25
+7892-POOKP,1,0.40186295,0.3,104.8,Contract,Female,<30,Yes,1,Month-to-Month,28
+6738-ISCBM,0,0.1926156,0.125,54.0,Streaming Music,Male,50+,No,0,One Year,44
+7691-XVTZH,0,0.010450252,0.003937008,89.95,Premium Tech Support,Female,30-50,Yes,0,Two Year,68
+2474-LCNUE,0,0.38269788,0.3,73.65,Contract,Female,<30,Yes,0,Month-to-Month,23
+2582-FFFZR,0,0.7011596,0.3452381,50.6,Contract,Female,30-50,No,0,Month-to-Month,22
+0618-XWMSS,1,0.34025177,0.2857143,74.9,Contract,Male,50+,No,0,Month-to-Month,28
+4114-QMKVN,0,0.0052999617,0.0,68.75,Streaming Music,Female,<30,Yes,1,One Year,56
+7952-OBOYL,0,0.8690844,0.7297297,89.85,Contract,Male,<30,No,0,Month-to-Month,3
+9134-WYRVP,0,0.13467471,0.125,86.35,Streaming TV,Male,50+,No,0,One Year,51
+3845-FXCYS,0,0.46961927,0.3,19.65,Contract,Male,50+,No,0,Month-to-Month,2
+5686-CMAWK,0,0.14675371,0.125,86.75,Online Security,Male,30-50,No,0,One Year,17
+6937-GCDGQ,0,0.08818005,0.11594203,48.95,Paperless Billing,Male,50+,Yes,1,One Year,19
+1710-RCXUS,0,0.3404264,0.2857143,90.35,Online Security,Male,50+,Yes,0,One Year,51
+9534-NSXEM,0,0.04658727,0.003937008,20.65,Paperless Billing,Male,<30,No,0,One Year,26
+2868-MZAGQ,1,0.9399492,0.8095238,79.25,Contract,Male,30-50,No,0,Month-to-Month,1
+4760-XOHVN,1,0.6884215,0.3452381,19.45,Contract,Female,50+,Yes,1,Month-to-Month,1
+3966-HRMZA,0,0.19055803,0.125,75.05,Online Security,Female,50+,No,0,One Year,3
+2882-WDTBA,0,0.014116686,0.003937008,75.75,Payment Method,Male,50+,Yes,0,Two Year,69
+0668-OGMHD,0,0.016516406,0.003937008,28.5,Contract,Female,<30,Yes,0,Month-to-Month,21
+2826-UWHIS,0,0.29389983,0.22222222,81.4,Contract,Male,50+,Yes,0,Month-to-Month,45
+1684-FLBGS,0,0.007054263,0.003937008,69.5,Contract,Female,50+,Yes,1,Month-to-Month,23
+9822-WMWVG,0,0.5526119,0.3,106.5,Monthly Charge,Female,<30,No,0,Month-to-Month,41
+4282-YMKNA,1,0.77631295,0.5185185,74.75,Contract,Female,50+,No,0,Month-to-Month,9
+9681-OXGVC,1,0.9368966,0.8095238,100.5,Contract,Female,50+,No,0,Month-to-Month,5
+6122-LJADA,0,0.0012809541,0.0,90.15,Internet Type,Male,30-50,Yes,1,Two Year,70
+5989-AXPUC,0,0.38678128,0.3,118.6,Monthly Charge,Female,<30,Yes,0,Two Year,68
+1394-SUIUH,0,0.0138932625,0.003937008,85.15,Payment Method,Female,50+,Yes,0,Two Year,44
+2740-TVLFN,0,0.8685636,0.7297297,50.15,Contract,Male,30-50,No,0,Month-to-Month,1
+5998-VVEJY,1,0.57697624,0.3452381,80.5,Contract,Male,30-50,No,0,Month-to-Month,26
+7670-ZBPOQ,0,0.4632894,0.3,61.05,Payment Method,Female,50+,Yes,0,One Year,58
+2101-RANCD,0,0.66163445,0.3452381,73.1,Contract,Female,50+,No,0,Month-to-Month,55
+0988-AADSA,0,0.0018991133,0.0,80.85,Internet Type,Female,30-50,Yes,1,Two Year,72
+0308-IVGOK,0,0.32160035,0.2857143,40.4,Online Security,Female,<30,No,0,One Year,11
+6258-NGCNG,0,0.3008191,0.22222222,23.5,Contract,Male,50+,No,0,Month-to-Month,7
+2405-LBMUW,0,0.06454794,0.11594203,50.7,Streaming Music,Female,<30,Yes,1,One Year,61
+2921-XWDJH,0,0.10781115,0.125,83.45,Premium Tech Support,Female,50+,Yes,0,Two Year,38
+1936-UAFEH,0,0.14081001,0.125,110.25,Monthly Charge,Female,30-50,No,0,Two Year,68
+0013-SMEOE,0,0.3560222,0.2857143,109.7,Monthly Charge,Female,50+,Yes,0,Two Year,71
+6407-GSJNL,0,0.025127787,0.003937008,24.95,Payment Method,Female,50+,No,0,Two Year,51
+8990-YOZLV,0,0.020296676,0.003937008,66.9,Paperless Billing,Female,30-50,No,0,Two Year,69
+6572-ADKRS,0,0.23856322,0.125,74.8,Contract,Female,<30,No,0,Month-to-Month,46
+4759-TRPLW,1,0.8778709,0.7297297,70.4,Contract,Male,30-50,No,0,Month-to-Month,1
+4717-GHADL,0,0.046042953,0.003937008,79.6,Payment Method,Female,30-50,No,0,Two Year,50
+7554-AKDQF,0,0.061237294,0.11594203,45.65,Contract,Female,<30,Yes,0,Month-to-Month,6
+1685-VAYJF,0,0.2662241,0.125,45.2,Contract,Male,30-50,No,0,Month-to-Month,11
+2867-UIMSS,1,0.9319402,0.8095238,80.5,Contract,Male,<30,No,0,Month-to-Month,1
+6821-BUXUX,1,0.8592193,0.64,96.65,Contract,Female,<30,No,0,Month-to-Month,13
+5561-NWEVX,1,0.9733138,1.0,79.2,Contract,Female,50+,Yes,0,Month-to-Month,2
+1455-HFBXA,0,0.019862663,0.003937008,91.6,Multiple Lines,Male,50+,Yes,0,Two Year,52
+1338-CECEE,0,0.05137634,0.003937008,68.5,Premium Tech Support,Male,<30,Yes,0,One Year,41
+6968-MHOMU,0,0.46494654,0.3,45.0,Online Security,Male,50+,Yes,0,One Year,58
+0841-NULXI,1,0.87928975,0.7297297,35.55,Contract,Male,30-50,No,0,Month-to-Month,1
+3043-SUDUA,0,0.17922354,0.125,19.9,Contract,Female,30-50,No,0,Month-to-Month,32
+0916-QOFDP,0,0.022339415,0.003937008,95.8,Monthly Charge,Female,50+,Yes,1,Two Year,14
+6549-BTYPG,0,0.022809327,0.003937008,60.8,Streaming Music,Female,<30,Yes,0,Two Year,60
+9526-JAWYF,1,0.9238638,0.8095238,89.8,Contract,Male,30-50,No,0,Month-to-Month,26
+9921-QFQUL,0,0.61813146,0.3452381,90.15,Contract,Female,30-50,Yes,0,Month-to-Month,23
+6689-KXGBO,1,0.8089949,0.64,50.55,Contract,Female,30-50,No,0,Month-to-Month,1
+2877-VDUER,0,0.0052851657,0.0,40.9,Online Security,Female,30-50,Yes,1,One Year,35
+2774-LVQUS,1,0.8978049,0.7297297,83.05,Contract,Female,50+,Yes,0,Month-to-Month,15
+3387-VATUS,1,0.8980544,0.7336871,94.85,Contract,Male,30-50,No,0,Month-to-Month,5
+2266-FUBDZ,0,0.0031818047,0.0,19.35,Device Protection Plan,Male,<30,Yes,1,Two Year,15
+2277-AXSDC,0,0.018111946,0.003937008,19.75,Payment Method,Female,30-50,No,0,One Year,32
+5047-LHVLY,1,0.99105984,1.0,0.0,Contract,Male,50+,No,0,Month-to-Month,1
+4706-DGAHW,0,0.25313237,0.125,45.2,Online Security,Male,50+,No,0,Two Year,1
+4765-OXPPD,1,0.71338475,0.3452381,65.0,Contract,Female,<30,Yes,0,Month-to-Month,9
+5650-YLIBA,0,0.68006885,0.3452381,81.15,Contract,Male,50+,No,0,Month-to-Month,31
+1453-RZFON,0,0.58039635,0.3452381,49.9,Contract,Female,30-50,No,1,Month-to-Month,1
+9253-VIFJQ,0,0.0046860753,0.0,67.05,Premium Tech Support,Male,50+,Yes,0,One Year,65
+5599-HVLTW,0,0.079595655,0.11594203,80.35,Online Security,Female,50+,No,0,Two Year,14
+0650-BWOZN,0,0.059958674,0.11594203,73.55,Premium Tech Support,Female,50+,No,0,Two Year,18
+2522-WLNSF,0,0.07007083,0.11594203,64.2,Online Security,Female,50+,Yes,0,One Year,34
+3393-FMZPV,1,0.8491091,0.64,100.25,Contract,Female,50+,No,0,Month-to-Month,25
+1041-RXHRA,1,0.5319559,0.3,70.25,Contract,Female,<30,No,0,Month-to-Month,41
+7660-HDPJV,1,0.8515009,0.64,69.2,Contract,Female,50+,No,0,Month-to-Month,1
+1722-LDZJS,0,0.013679508,0.003937008,20.2,Streaming TV,Male,30-50,Yes,1,One Year,53
+3521-HTQTV,0,0.06475535,0.11594203,26.1,Payment Method,Male,50+,No,0,Two Year,34
+6047-SUHPR,0,0.0052544554,0.0,59.8,Premium Tech Support,Male,50+,Yes,1,One Year,39
+5939-SXWHM,0,0.0482177,0.003937008,26.3,Payment Method,Male,50+,Yes,1,Two Year,48
+0601-WZHJF,1,0.80514544,0.64,46.35,Contract,Male,50+,Yes,0,Month-to-Month,14
+5027-XWQHA,1,0.4168278,0.3,44.75,Contract,Male,30-50,No,0,Month-to-Month,6
+1000-AJSLD,1,0.85721934,0.64,20.1,Contract,Male,<30,No,0,Month-to-Month,1
+5143-EGQFK,1,0.9786935,1.0,29.65,Contract,Female,50+,No,0,Month-to-Month,10
+8943-URTMR,1,0.8982455,0.73681056,79.65,Contract,Female,50+,No,0,Month-to-Month,2
+5016-ETTFF,1,0.49925688,0.3,29.5,Contract,Male,30-50,No,0,Month-to-Month,10
+8099-MZPUJ,0,0.0014112258,0.0,111.8,Monthly Charge,Male,30-50,Yes,1,Two Year,48
+4124-MMETB,1,0.6467437,0.3452381,94.65,Contract,Male,50+,No,0,Month-to-Month,22
+2773-MADBQ,0,0.04070257,0.003937008,53.1,Paperless Billing,Female,30-50,No,0,Two Year,36
+8309-PPCED,0,0.13922822,0.125,110.45,Monthly Charge,Female,30-50,Yes,0,Two Year,72
+8100-HZZLJ,0,0.25391802,0.125,63.95,Contract,Female,<30,No,1,Month-to-Month,43
+7976-CICYS,0,0.28089526,0.125,20.7,Contract,Male,30-50,No,0,Month-to-Month,4
+7883-ROJOC,0,0.36400136,0.2857143,44.9,Contract,Female,30-50,Yes,0,Month-to-Month,19
+2242-MFOTG,0,0.16350965,0.125,80.1,Premium Tech Support,Male,<30,No,0,One Year,33
+9518-XXBXE,0,0.018008238,0.003937008,75.3,Online Backup,Male,50+,Yes,0,Two Year,10
+6917-IAYHD,0,0.22228149,0.125,33.6,Contract,Male,30-50,No,1,Month-to-Month,1
+9624-EGDEQ,0,0.019420242,0.003937008,19.8,Internet Service,Female,30-50,No,0,Two Year,37
+0487-CRLZF,0,0.04823432,0.003937008,74.45,Online Security,Female,50+,No,0,Two Year,49
+5895-QSXOD,0,0.49231046,0.3,70.05,Contract,Male,30-50,No,0,Month-to-Month,9
+0468-YRPXN,0,0.61041236,0.3452381,98.8,Contract,Male,50+,No,0,Month-to-Month,29
+8727-XDPUD,0,0.031080477,0.003937008,35.8,Online Security,Male,50+,No,0,Two Year,37
+6080-LNESI,0,0.053837534,0.003937008,24.75,Multiple Lines,Male,50+,No,0,Two Year,51
+7694-VLBWQ,1,0.12860966,0.125,104.1,Monthly Charge,Male,50+,Yes,0,One Year,67
+5871-DGTXZ,0,0.023401918,0.003937008,19.8,Device Protection Plan,Male,50+,No,0,One Year,32
+9894-EZEWG,1,0.88634616,0.7297297,74.3,Contract,Female,30-50,No,0,Month-to-Month,1
+3865-ZFZIB,0,0.01420623,0.003937008,19.65,Device Protection Plan,Male,<30,No,0,Two Year,19
+7384-GHBPI,1,0.94859856,0.8095238,35.15,Contract,Male,50+,Yes,0,Month-to-Month,3
+8883-GRDWQ,0,0.07802235,0.11594203,54.0,Online Backup,Male,50+,No,0,One Year,20
+3642-BYHDO,0,0.0021629003,0.0,19.9,Payment Method,Female,30-50,Yes,1,Two Year,71
+4137-BTIKL,0,0.6904545,0.3452381,90.75,Contract,Male,50+,No,0,Month-to-Month,2
+5144-PQCDZ,0,0.37248474,0.3,19.95,Contract,Male,50+,No,0,Month-to-Month,4
+2270-CHBFN,0,0.020777069,0.003937008,95.1,Contract,Female,30-50,Yes,0,Month-to-Month,44
+2592-HODOV,0,0.02046174,0.003937008,19.3,Device Protection Plan,Male,30-50,No,0,One Year,13
+3523-BRGUW,0,0.019591803,0.003937008,19.3,Device Protection Plan,Male,50+,No,0,One Year,26
+0678-RLHVP,0,0.26073167,0.125,105.55,Monthly Charge,Female,30-50,No,0,Two Year,53
+7576-JMYWV,0,0.0031117038,0.0,110.2,Monthly Charge,Female,50+,Yes,1,Two Year,46
+2061-VVFST,0,0.44679642,0.3,19.5,Contract,Female,50+,Yes,0,Month-to-Month,37
+8450-LUGUK,0,0.005855765,0.0,24.1,Payment Method,Female,30-50,Yes,1,Two Year,37
+6479-VDGRK,0,0.0037398806,0.0,85.3,Internet Type,Female,30-50,Yes,1,Two Year,72
+2749-CTKAJ,0,0.023192123,0.003937008,20.15,Device Protection Plan,Male,30-50,Yes,0,One Year,22
+2869-ADAWR,1,0.43390307,0.3,89.3,Contract,Female,30-50,No,0,Month-to-Month,45
+5480-XTFFL,0,0.0023037856,0.0,21.0,Num_Internet_Addons,Female,50+,Yes,1,Two Year,31
+9837-FWLCH,0,0.054499816,0.003937008,19.2,Contract,Male,30-50,Yes,1,Month-to-Month,12
+8149-RSOUN,1,0.96339834,0.95,93.85,Contract,Female,30-50,No,0,Month-to-Month,1
+5371-VYLSX,0,0.6262408,0.3452381,83.4,Contract,Female,50+,No,0,Month-to-Month,50
+2027-DNKIV,0,0.02566323,0.003937008,58.75,Paperless Billing,Male,<30,Yes,1,One Year,37
+1768-ZAIFU,1,0.97442245,1.0,25.2,Contract,Female,50+,No,0,Month-to-Month,1
+2079-FBMZK,1,0.75566876,0.5185185,69.25,Contract,Female,50+,No,0,Month-to-Month,6
+8780-YRMTT,0,0.101901755,0.125,47.4,Payment Method,Female,50+,No,0,Two Year,66
+8118-LSUEL,1,0.96567255,0.95,106.4,Contract,Male,50+,No,0,Month-to-Month,23
+7266-GSSJX,0,0.046441767,0.003937008,20.45,Contract,Male,30-50,Yes,1,Month-to-Month,11
+3753-TSEMP,1,0.67269516,0.3452381,88.15,Contract,Female,<30,Yes,0,Month-to-Month,15
+4971-PUYQO,1,0.95825297,0.9230769,94.55,Contract,Female,30-50,No,0,Month-to-Month,27
+3870-MQAMG,1,0.74403805,0.5,110.35,Monthly Charge,Female,<30,Yes,0,One Year,54
+0322-YINQP,1,0.66299564,0.3452381,48.55,Contract,Male,30-50,No,0,Month-to-Month,1
+1585-MQSSU,1,0.39738402,0.3,51.5,Contract,Male,30-50,No,0,Month-to-Month,17
+7590-VHVEG,0,0.9415553,0.8095238,29.85,Contract,Female,30-50,Yes,0,Month-to-Month,1
+7284-ZZLOH,0,0.007798045,0.003937008,53.3,Premium Tech Support,Male,30-50,Yes,0,Two Year,45
+4781-ZXYGU,0,0.040544808,0.003937008,20.15,Contract,Male,<30,Yes,1,Month-to-Month,1
+5980-BDHPY,0,0.002648899,0.0,0.0,Payment Method,Male,30-50,Yes,0,Two Year,72
+4211-MMAZN,1,0.8269599,0.64,20.25,Contract,Male,30-50,No,0,Month-to-Month,1
+7912-SYRQT,1,0.8878934,0.7297297,75.1,Contract,Female,30-50,No,0,Month-to-Month,7
+7695-PKLCZ,0,0.004582804,0.0,20.5,Internet Service,Female,30-50,No,0,Two Year,68
+4667-QONEA,0,0.02065717,0.003937008,74.85,Internet Type,Female,50+,Yes,0,One Year,60
+8659-HDIYE,0,0.015114004,0.003937008,74.65,Online Security,Female,50+,No,0,Two Year,64
+0365-BZUWY,0,0.9263507,0.8095238,102.55,Contract,Male,50+,Yes,0,Month-to-Month,17
+2190-BCXEC,0,0.038489055,0.003937008,78.85,Contract,Female,50+,Yes,0,Month-to-Month,40
+8350-NYMVI,0,0.35318035,0.2857143,41.1,Contract,Female,30-50,No,0,Month-to-Month,39
+6789-HJBWG,0,0.4153464,0.3,49.4,Contract,Female,<30,No,0,Month-to-Month,12
+8331-ZXFOE,0,0.05414917,0.003937008,71.1,Paperless Billing,Female,50+,No,0,One Year,58
+7096-UCLNH,0,0.4907979,0.3,20.05,Contract,Male,30-50,No,0,Month-to-Month,1
+6296-DDOOR,0,0.085169494,0.11594203,58.2,Online Security,Female,<30,No,0,One Year,19
+5780-INQIK,0,0.49491584,0.3,49.4,Contract,Female,50+,No,0,Month-to-Month,8
+0550-DCXLH,0,0.6036576,0.3452381,73.35,Contract,Male,50+,No,0,Month-to-Month,13
+5666-MBJPT,0,0.021010147,0.003937008,25.1,Paperless Billing,Male,<30,No,0,Two Year,65
+8861-HGGKB,1,0.952587,0.9230769,86.45,Contract,Female,50+,No,0,Month-to-Month,10
+6542-LWGXJ,0,0.7986238,0.64,25.0,Contract,Male,30-50,Yes,0,Month-to-Month,3
+3317-VLGQT,0,0.25782257,0.125,78.1,Contract,Female,50+,Yes,0,Month-to-Month,14
+5394-MEITZ,0,0.044657644,0.003937008,80.6,Internet Type,Female,<30,Yes,0,Two Year,60
+8930-XOTDP,0,0.3258585,0.2857143,55.95,Contract,Female,30-50,Yes,1,Month-to-Month,18
+9626-WEQRM,0,0.31219316,0.2857143,29.15,Contract,Female,50+,No,0,Month-to-Month,4
+2263-SFSQZ,0,0.0023368774,0.0,24.95,Multiple Lines,Male,30-50,Yes,1,Two Year,51
+8313-NDOIA,0,0.78809184,0.64,104.15,Contract,Female,30-50,No,0,Month-to-Month,24
+6257-DTAYD,0,0.3348351,0.2857143,104.15,Monthly Charge,Male,<30,Yes,0,Two Year,71
+4923-ADWXJ,0,0.45076966,0.3,65.8,Contract,Female,30-50,No,0,Month-to-Month,25
+7739-LAXOG,1,0.9009261,0.75,91.05,Contract,Female,50+,Yes,0,Month-to-Month,32
+8614-VGMMV,1,0.7652778,0.5185185,49.1,Contract,Female,30-50,No,0,Month-to-Month,15
+3453-RTHJQ,0,0.8000676,0.64,69.1,Contract,Male,50+,No,0,Month-to-Month,6
+3987-KQDDU,0,0.6469147,0.3452381,75.6,Contract,Male,50+,No,0,Month-to-Month,9
+1074-WVEVG,0,0.004113854,0.0,20.35,Device Protection Plan,Female,<30,Yes,0,One Year,59
+6997-UVGOX,0,0.00026425676,0.0,85.45,Streaming Music,Male,30-50,Yes,1,Two Year,71
+4067-HLYQI,0,0.8281482,0.64,70.4,Contract,Female,30-50,No,0,Month-to-Month,33
+2995-YWTCD,0,0.038680285,0.003937008,24.9,Payment Method,Female,<30,Yes,1,Two Year,19
+4976-LNFVV,0,0.50995344,0.3,34.3,Contract,Male,50+,Yes,0,Month-to-Month,19
+1293-HHSHJ,0,0.018026512,0.003937008,21.1,Device Protection Plan,Female,50+,No,0,One Year,35
+9163-GHAYE,0,0.55930114,0.3452381,48.85,Contract,Female,30-50,No,0,Month-to-Month,15
+2460-FPSYH,1,0.7567753,0.5185185,55.8,Contract,Female,50+,No,0,Month-to-Month,40
+1904-WAJAA,0,0.015643077,0.003937008,64.35,Premium Tech Support,Female,<30,Yes,1,Two Year,24
+9617-INGJY,0,0.8696801,0.7297297,70.6,Contract,Male,30-50,No,0,Month-to-Month,1
+1676-MQAOA,0,0.013218468,0.003937008,75.1,Paperless Billing,Male,30-50,No,0,Two Year,72
+5133-POWUA,0,0.75750107,0.5185185,45.8,Contract,Male,30-50,No,0,Month-to-Month,1
+7964-YESJC,0,0.044623174,0.003937008,66.3,Contract,Female,<30,Yes,0,Month-to-Month,24
+5093-FEGLU,0,0.11636769,0.125,19.65,Payment Method,Female,<30,Yes,0,Two Year,47
+3871-IKPYH,1,0.9568218,0.9230769,69.1,Contract,Male,50+,No,0,Month-to-Month,1
+5124-EOGYE,0,0.021260297,0.003937008,20.45,Streaming Movies,Male,50+,No,0,Two Year,31
+9190-MFJLN,1,0.85966504,0.64,95.9,Contract,Male,50+,No,0,Month-to-Month,19
+1092-WPIVQ,0,0.0063763764,0.003937008,25.1,Multiple Lines,Female,30-50,Yes,1,Two Year,18
+0947-IDHRQ,1,0.84959,0.64,80.3,Contract,Female,<30,No,0,Month-to-Month,7
+9530-EHPOH,1,0.9000279,0.75,53.75,Contract,Male,50+,No,0,Month-to-Month,11
+8778-LMWTJ,0,0.49873555,0.3,74.85,Contract,Female,<30,No,0,Month-to-Month,9
+1982-FEBTD,0,0.025820589,0.003937008,25.6,Multiple Lines,Female,<30,Yes,1,Two Year,23
+5619-XZZKR,0,0.05620583,0.003937008,19.95,Device Protection Plan,Male,30-50,No,0,One Year,4
+5268-DSMNQ,0,0.15482363,0.125,97.95,Monthly Charge,Female,50+,Yes,0,One Year,62
+6178-KFNHS,1,0.63961446,0.3452381,78.3,Contract,Female,30-50,No,0,Month-to-Month,12
+7480-SPLEF,0,0.002588255,0.0,26.0,Payment Method,Male,50+,Yes,1,Two Year,69
+7938-OUHIO,1,0.86591375,0.64,98.7,Contract,Male,<30,No,0,Month-to-Month,3
+2233-FAGXV,0,0.03691405,0.003937008,24.3,Contract,Female,30-50,Yes,1,Month-to-Month,5
+9912-GVSEQ,1,0.98656344,1.0,93.85,Contract,Female,50+,Yes,0,Month-to-Month,26
+5025-GOOKI,0,0.11130775,0.125,18.9,Contract,Female,30-50,No,0,Month-to-Month,20
+5385-SUIRI,1,0.8320594,0.64,104.2,Monthly Charge,Male,50+,Yes,0,Month-to-Month,52
+9700-ZCLOT,0,0.20233378,0.125,20.0,Contract,Male,30-50,No,0,Month-to-Month,2
+6169-PPETC,0,0.0018962801,0.0,20.5,Payment Method,Male,30-50,Yes,1,Two Year,35
+3580-GICBM,0,0.0019272226,0.0,24.2,Multiple Lines,Female,50+,Yes,1,Two Year,61
+0619-OLYUR,0,0.20768014,0.125,111.9,Monthly Charge,Male,30-50,Yes,0,Two Year,72
+0323-XWWTN,0,0.016396249,0.003937008,26.4,Multiple Lines,Male,30-50,No,1,Two Year,3
+5692-FPTAH,1,0.7516224,0.5185185,45.4,Contract,Female,30-50,No,0,Month-to-Month,1
+5348-CAGXB,0,0.836622,0.64,89.55,Contract,Male,50+,No,0,Month-to-Month,12
+6166-YIPFO,0,0.003995076,0.0,64.7,Payment Method,Male,30-50,Yes,0,Two Year,72
+0270-THENM,0,0.0013903559,0.0,69.85,Payment Method,Male,50+,Yes,1,Two Year,72
+3296-SILRA,1,0.5223287,0.3,76.4,Contract,Female,50+,Yes,0,Month-to-Month,1
+1704-NRWYE,1,0.94105506,0.8095238,80.85,Contract,Female,50+,No,0,Month-to-Month,9
+9146-JRIOX,0,0.14938292,0.125,25.55,Contract,Female,30-50,Yes,1,Month-to-Month,14
+2057-BOYKM,0,0.0009096825,0.0,96.6,Monthly Charge,Female,50+,Yes,0,Two Year,72
+9242-TKFSV,0,0.0024525416,0.0,65.1,Streaming Music,Male,50+,Yes,0,Two Year,72
+5701-YVSVF,0,0.040139474,0.003937008,82.9,Online Security,Female,50+,Yes,0,One Year,11
+3569-VLDHH,0,0.0117508285,0.003937008,75.1,Paperless Billing,Male,50+,Yes,1,One Year,66
+8874-EJNSR,0,0.0014014996,0.0,25.2,Multiple Lines,Male,50+,Yes,1,Two Year,39
+8111-RKSPX,1,0.9018331,0.75,72.2,Contract,Male,<30,No,0,Month-to-Month,4
+9074-KGVOX,0,0.0030257516,0.0,39.45,Contract,Male,30-50,Yes,1,Month-to-Month,50
+5913-INRQV,0,0.015663318,0.003937008,90.15,Online Backup,Male,50+,Yes,0,One Year,34
+1159-WFSGR,0,0.038023204,0.003937008,20.4,Contract,Female,50+,Yes,1,Month-to-Month,16
+9108-EJFJP,0,0.5489216,0.3,53.55,Contract,Female,<30,Yes,0,Month-to-Month,1
+4821-SJHJV,0,0.00806913,0.003937008,89.6,Contract,Female,<30,Yes,1,Month-to-Month,32
+2111-DWYHN,0,0.4149286,0.3,21.1,Contract,Male,30-50,No,0,Month-to-Month,1
+1407-DIGZV,0,0.0014285926,0.0,19.1,Payment Method,Female,30-50,Yes,1,Two Year,3
+6047-YHPVI,1,0.67209876,0.3452381,69.7,Contract,Male,50+,No,1,Month-to-Month,5
+9800-OUIGR,0,0.0026253136,0.0,20.0,Streaming Movies,Male,50+,Yes,1,Two Year,66
+8580-QVLOC,1,0.029523237,0.003937008,92.45,Streaming TV,Female,50+,Yes,0,Two Year,72
+3704-IEAXF,0,0.0019669377,0.0,53.65,Online Security,Female,30-50,Yes,1,Two Year,72
+4877-TSOFF,0,0.0027863546,0.0,75.75,Streaming Music,Female,30-50,Yes,1,One Year,55
+0410-IPFTY,0,0.8901911,0.7297297,83.85,Contract,Female,50+,Yes,0,Month-to-Month,31
+1010-DIAUQ,1,0.95971996,0.95,96.5,Contract,Male,50+,No,0,Month-to-Month,5
+5846-NEQVZ,0,0.012510954,0.003937008,70.85,Streaming Music,Male,<30,Yes,0,Two Year,71
+4694-PHWFW,0,0.06800818,0.11594203,19.95,Contract,Female,<30,No,1,Month-to-Month,8
+4419-UJMUS,0,0.05069187,0.003937008,99.35,Monthly Charge,Male,50+,Yes,1,Two Year,69
+2180-DXNEG,1,0.85280466,0.64,96.0,Contract,Female,30-50,No,0,Month-to-Month,12
+8220-OCUFY,0,0.236811,0.125,60.25,Paperless Billing,Female,30-50,No,0,One Year,21
+8290-YWKHZ,1,0.95339584,0.9230769,93.2,Contract,Female,50+,Yes,0,Month-to-Month,32
+6574-MCOEH,0,0.040643785,0.003937008,79.15,Online Security,Female,30-50,Yes,1,One Year,33
+0516-QREYC,0,0.035861813,0.003937008,20.3,Paperless Billing,Female,50+,No,0,Two Year,24
+2845-KDHVX,0,0.0025888323,0.0,68.3,Online Security,Female,50+,Yes,0,Two Year,64
+5640-CAXOA,0,0.08192303,0.11594203,40.35,Streaming Music,Female,<30,No,0,One Year,30
+7854-FOKSF,1,0.8589384,0.64,35.9,Contract,Male,50+,No,0,Month-to-Month,1
+2506-TNFCO,1,0.98767686,1.0,69.55,Contract,Female,50+,Yes,0,Month-to-Month,1
+8345-MVDYC,0,0.0558606,0.003937008,81.65,Streaming TV,Female,50+,No,0,Two Year,45
+8634-MPHTR,1,0.9793018,1.0,100.05,Contract,Male,50+,Yes,0,Month-to-Month,47
+1976-AZZPJ,0,0.52739537,0.3,34.2,Contract,Male,30-50,Yes,0,Month-to-Month,7
+0795-GMVQO,0,0.52057266,0.3,109.9,Monthly Charge,Male,30-50,Yes,0,One Year,67
+4945-RVMTE,0,0.4293787,0.3,59.55,Contract,Female,50+,No,0,Month-to-Month,28
+7663-CUXZB,0,0.034242157,0.003937008,113.75,Monthly Charge,Male,30-50,Yes,0,Two Year,59
+9667-TKTVZ,0,0.5494087,0.3,54.35,Contract,Female,30-50,No,0,Month-to-Month,2
+1623-NLDOT,1,0.2953056,0.22222222,33.55,Payment Method,Female,50+,Yes,0,One Year,42
+5832-TRLPB,0,0.38504857,0.3,75.35,Online Security,Male,30-50,No,0,One Year,29
+6950-TWMYB,0,0.0042090775,0.0,79.95,Paperless Billing,Male,30-50,Yes,1,Two Year,54
+0082-LDZUE,0,0.60738176,0.3452381,44.3,Contract,Male,50+,No,0,Month-to-Month,1
+2372-HWUHI,1,0.6740144,0.3452381,44.35,Contract,Male,30-50,No,0,Month-to-Month,2
+6878-GGDWG,0,0.5753035,0.3452381,19.4,Contract,Female,50+,Yes,0,Month-to-Month,32
+4302-ZYFEL,0,0.0007925754,0.0,20.55,Paperless Billing,Male,<30,Yes,1,One Year,69
+3985-HOYPM,0,0.030186662,0.003937008,19.4,Internet Service,Male,<30,No,0,One Year,26
+5339-PXDVH,0,0.8370885,0.64,90.65,Contract,Male,30-50,No,0,Month-to-Month,4
+6156-UZDLF,0,0.05771797,0.11594203,87.15,Paperless Billing,Female,<30,No,0,One Year,26
+0643-OKLRP,1,0.9028428,0.75,80.35,Contract,Female,50+,Yes,0,Month-to-Month,47
+6010-DDPPW,0,0.004583348,0.0,25.15,Payment Method,Male,50+,Yes,0,Two Year,70
+5010-IPEAQ,0,0.0052674892,0.0,54.2,Internet Type,Female,<30,Yes,1,Two Year,67
+6656-JWRQX,0,0.5078646,0.3,30.55,Contract,Female,50+,No,0,Month-to-Month,1
+3707-GNWHM,1,0.9524133,0.9230769,74.25,Contract,Male,<30,No,0,Month-to-Month,1
+8008-OTEZX,0,0.017107785,0.003937008,19.65,Device Protection Plan,Female,30-50,Yes,1,One Year,35
+5469-CTCWN,1,0.9203715,0.8095238,106.0,Monthly Charge,Male,50+,Yes,0,One Year,61
+8980-WQFWL,0,0.61462533,0.3452381,62.1,Contract,Female,50+,No,0,Month-to-Month,35
+1976-CFOCS,1,0.9554346,0.9230769,46.0,Contract,Female,50+,Yes,0,Month-to-Month,1
+5298-GSTLM,0,0.42797938,0.3,101.4,Monthly Charge,Female,50+,No,0,One Year,60
+6240-EURKS,1,0.5083823,0.3,35.0,Contract,Female,<30,No,0,Month-to-Month,18
+6504-VBLFL,0,0.0040505333,0.0,58.6,Premium Tech Support,Male,30-50,Yes,0,Two Year,55
+4192-GORJT,1,0.9580489,0.9230769,94.45,Contract,Male,30-50,Yes,0,Month-to-Month,5
+0727-IWKVK,1,0.86061686,0.64,79.9,Contract,Male,30-50,Yes,0,Month-to-Month,9
+9114-AAFQH,0,0.0507061,0.003937008,65.65,Streaming Music,Female,<30,Yes,0,One Year,48
+0825-CPPQH,0,0.0026414858,0.0,19.1,Internet Service,Female,<30,Yes,0,Two Year,71
+5229-DTFYB,0,0.24282345,0.125,98.8,Monthly Charge,Female,50+,No,0,Two Year,41
+9492-TOKRI,1,0.6212339,0.3452381,90.0,Contract,Female,50+,No,0,Month-to-Month,18
+5447-VYTKW,0,0.13979658,0.125,53.45,Contract,Male,50+,No,0,Month-to-Month,27
+9862-KJTYK,0,0.17911789,0.125,25.35,Contract,Male,<30,No,1,Month-to-Month,19
+0956-SYCWG,0,0.08507362,0.11594203,19.65,Payment Method,Female,50+,No,0,One Year,13
+2865-TCHJW,1,0.976263,1.0,89.2,Contract,Female,50+,No,0,Month-to-Month,4
+3146-MSEGF,0,0.04379975,0.003937008,88.05,Paperless Billing,Female,50+,Yes,0,Two Year,72
+8773-HHUOZ,1,0.52447206,0.3,64.7,Contract,Female,<30,No,0,Month-to-Month,17
+9871-ELEYA,0,0.022918908,0.003937008,67.65,Streaming TV,Female,<30,No,0,Two Year,34
+4236-UJPWO,0,0.7902191,0.64,24.5,Contract,Female,30-50,No,0,Month-to-Month,2
+7080-TNUWP,0,0.09571344,0.11594203,95.0,Monthly Charge,Male,30-50,Yes,0,One Year,70
+4877-EVATK,1,0.55847734,0.33181915,20.0,Contract,Male,30-50,No,0,Month-to-Month,1
+5339-TJFEK,0,0.012213914,0.003937008,105.5,Monthly Charge,Male,<30,Yes,1,Month-to-Month,62
+9708-KFDBY,0,0.343946,0.2857143,20.55,Contract,Male,<30,No,0,Month-to-Month,1
+9631-XEYKE,0,0.54024994,0.3,50.4,Contract,Male,<30,No,0,Month-to-Month,3
+8042-RNLKO,0,0.05693012,0.04086656,25.45,Payment Method,Male,30-50,No,0,One Year,66
+6578-KRMAW,0,0.43963945,0.3,93.4,Contract,Male,<30,No,0,Month-to-Month,32
+9650-VBUOG,0,0.0009275586,0.0,25.05,Multiple Lines,Male,30-50,Yes,1,Two Year,38
+8048-DSDFQ,0,0.36537743,0.2857143,20.2,Contract,Male,50+,No,0,Month-to-Month,1
+1552-AAGRX,0,0.50147307,0.3,106.4,Monthly Charge,Female,<30,No,0,Month-to-Month,30
+6050-FFXES,0,0.10480469,0.125,105.35,Monthly Charge,Female,50+,Yes,0,Two Year,69
+8010-EZLOU,1,0.9123674,0.8095238,80.2,Contract,Male,50+,No,0,Month-to-Month,15
+6859-RKMZJ,0,0.06597584,0.11594203,0.0,Contract,Male,30-50,Yes,0,Month-to-Month,11
+7980-MHFLQ,0,0.0010144709,0.0,24.9,Multiple Lines,Female,30-50,Yes,1,Two Year,72
+3627-FCRDW,1,0.6040534,0.3452381,71.0,Contract,Female,30-50,No,0,Month-to-Month,9
+9685-WKZGT,1,0.92646146,0.8095238,74.95,Contract,Male,50+,No,0,Month-to-Month,14
+3088-LHEFH,0,0.62722194,0.3452381,79.0,Contract,Female,<30,No,0,Month-to-Month,11
+8577-QSOCG,0,0.0009773048,0.0,20.2,Paperless Billing,Female,50+,Yes,1,Two Year,38
+0074-HDKDG,0,0.085484564,0.11594203,61.6,Premium Tech Support,Male,30-50,Yes,0,One Year,25
+7950-XWOVN,0,0.29185,0.15596573,34.7,Contract,Male,50+,No,0,Month-to-Month,11
+5133-VRSAB,0,0.33905682,0.2857143,29.35,Contract,Male,30-50,No,0,Month-to-Month,8
+9611-CTWIH,1,0.8729145,0.7297297,89.45,Contract,Female,50+,No,0,Month-to-Month,3
+6823-SIDFQ,0,0.0105812065,0.003937008,18.25,Device Protection Plan,Male,50+,No,0,One Year,28
+4274-OWWYO,1,0.92103004,0.8095238,74.35,Contract,Male,50+,No,0,Month-to-Month,1
+7302-ZHMHP,0,0.28037235,0.125,19.15,Contract,Female,30-50,No,0,Month-to-Month,1
+7779-ORAEL,0,0.022359453,0.003937008,75.15,Multiple Lines,Male,50+,Yes,0,Two Year,45
+3276-HDUEG,1,0.97462666,1.0,75.05,Contract,Female,<30,No,0,Month-to-Month,1
+2737-YNGYW,1,0.83449894,0.64,80.55,Contract,Female,<30,No,0,Month-to-Month,2
+7503-EPSZW,0,0.0033735663,0.0,24.05,Payment Method,Female,30-50,Yes,1,Two Year,64
+4043-MKDTV,0,0.0069623846,0.003937008,105.25,Monthly Charge,Male,50+,Yes,0,Two Year,71
+1169-SAOCL,0,0.5007677,0.3,106.65,Monthly Charge,Male,30-50,No,0,One Year,49
+8191-XWSZG,0,0.07843792,0.11594203,20.65,Payment Method,Female,50+,No,0,One Year,52
+1534-OULXE,0,0.0059265,0.0,49.7,Payment Method,Female,30-50,Yes,1,One Year,61
+9602-WCXPI,0,0.013446542,0.003937008,20.15,Internet Service,Male,<30,No,0,One Year,50
+3320-VEOYC,0,0.93597287,0.8095238,95.6,Contract,Male,50+,No,0,Month-to-Month,14
+8375-KVTHK,0,0.84331936,0.64,100.3,Monthly Charge,Male,30-50,Yes,0,One Year,68
+3132-TVFDZ,1,0.8790349,0.7297297,44.85,Contract,Male,50+,Yes,0,Month-to-Month,57
+4385-ZKVNW,0,0.038650848,0.003937008,54.9,Contract,Male,50+,Yes,1,Month-to-Month,44
+3370-GQEAL,0,0.0050627645,0.0,85.45,Contract,Male,50+,Yes,1,Month-to-Month,30
+8670-ERCJH,0,0.060847603,0.11594203,113.4,Monthly Charge,Male,30-50,No,0,Two Year,72
+4819-HJPIW,0,0.2886889,0.125,25.15,Contract,Male,30-50,No,0,Month-to-Month,18
+2428-HYUNX,0,0.018662212,0.003937008,19.35,Paperless Billing,Male,50+,Yes,0,Two Year,44
+1535-VTJOQ,0,0.02128661,0.003937008,25.15,Multiple Lines,Female,<30,No,0,Two Year,24
+5310-NOOVA,0,0.039860558,0.003937008,19.95,Payment Method,Male,50+,No,0,Two Year,46
+2000-MPKCA,0,0.44236806,0.3,107.75,Monthly Charge,Female,50+,No,0,One Year,58
+0973-KYVNF,0,0.0033842626,0.0,70.65,Premium Tech Support,Female,50+,Yes,0,Two Year,72
+5813-UECBU,1,0.84756887,0.64,83.85,Contract,Male,50+,No,0,Month-to-Month,33
+8626-XHBIE,0,0.008963372,0.003937008,24.8,Paperless Billing,Male,30-50,No,1,Two Year,56
+7351-KYHQH,0,0.075789295,0.11594203,64.95,Online Security,Female,50+,No,0,Two Year,7
+9046-DQMTP,0,0.15545607,0.125,20.75,Contract,Male,30-50,No,0,Month-to-Month,35
+4580-TMHJU,1,0.3389517,0.2857143,56.15,Contract,Female,50+,Yes,0,Month-to-Month,43
+4526-ZJJTM,0,0.24871822,0.125,88.4,Online Security,Female,50+,Yes,0,Two Year,25
+5850-BDWCY,0,0.2596126,0.125,20.2,Contract,Female,50+,No,0,Month-to-Month,6
+9470-YFUYI,0,0.0044640126,0.0,71.0,Payment Method,Male,50+,Yes,0,One Year,71
+0939-YAPAF,1,0.83294183,0.64,100.25,Contract,Female,30-50,No,0,Month-to-Month,35
+5375-XLDOF,0,0.0064809276,0.003937008,114.35,Monthly Charge,Male,<30,Yes,1,Two Year,69
+2164-SOQXL,0,0.007023558,0.003937008,20.05,Contract,Female,30-50,Yes,1,Month-to-Month,20
+8016-ZMGMO,0,0.3416723,0.2857143,70.85,Online Security,Female,50+,Yes,0,One Year,66
+4248-QPAVC,1,0.9806716,1.0,85.35,Contract,Female,50+,Yes,0,Month-to-Month,17
+2466-FCCPT,0,0.004471684,0.0,0.0,Payment Method,Female,50+,Yes,1,One Year,20
+2984-MIIZL,1,0.76628286,0.5185185,74.8,Contract,Male,50+,No,0,Month-to-Month,4
+9003-CPATH,0,0.37539122,0.3,79.9,Contract,Male,50+,No,0,Month-to-Month,42
+7074-IEVOJ,1,0.9614857,0.95,79.4,Contract,Female,50+,No,0,Month-to-Month,3
+2007-QVGAW,0,0.002050686,0.0,19.35,Paperless Billing,Female,50+,Yes,1,Two Year,68
+5961-VUSRV,0,0.05762144,0.11594203,19.35,Paperless Billing,Female,50+,No,0,One Year,12
+6856-RAURS,0,0.84835833,0.64,74.9,Contract,Female,50+,No,0,Month-to-Month,2
+8404-FYDIB,0,0.36103755,0.2857143,86.65,Contract,Male,<30,No,0,Month-to-Month,26
+8679-LZBMD,0,0.0563393,0.003937008,90.65,Premium Tech Support,Male,30-50,Yes,0,One Year,44
+4628-CTTLA,1,0.46674365,0.3,39.3,Contract,Male,<30,No,0,Month-to-Month,57
+6040-CGACY,0,0.14885105,0.125,19.6,Contract,Female,30-50,No,0,Month-to-Month,15
+9360-AHGNL,1,0.034627438,0.003937008,109.55,Monthly Charge,Female,50+,Yes,0,One Year,43
+3774-VBNXY,0,0.058102045,0.11594203,20.2,Device Protection Plan,Female,<30,Yes,0,Two Year,64
+9938-EKRGF,0,0.60341036,0.3452381,84.45,Contract,Female,50+,No,0,Month-to-Month,15
+6261-LHRTG,0,0.36072758,0.2857143,54.75,Contract,Female,<30,No,0,Month-to-Month,26
+6203-HBZPA,0,0.027935164,0.003937008,63.9,Streaming TV,Male,50+,No,0,Two Year,52
+6486-LHTMA,0,0.67074835,0.3452381,90.7,Online Security,Female,50+,Yes,0,One Year,31
+8361-LBRDI,0,0.030057741,0.003937008,24.35,Multiple Lines,Female,30-50,No,0,Two Year,58
+7395-IGJOS,1,0.94456583,0.8095238,81.5,Contract,Male,50+,Yes,0,Month-to-Month,17
+4001-TSBTV,0,0.008643217,0.003937008,91.55,Contract,Female,30-50,Yes,1,Month-to-Month,58
+8019-ENHXU,1,0.8969659,0.7297297,99.45,Contract,Male,50+,Yes,0,Month-to-Month,42
+7315-WYOAW,0,0.7916537,0.64,100.75,Contract,Male,<30,No,0,Month-to-Month,13
+2674-MLXMN,0,0.0818852,0.11594203,99.65,Monthly Charge,Female,50+,No,0,Two Year,71
+6174-NRBTZ,0,0.08061462,0.11594203,30.75,Paperless Billing,Male,30-50,No,0,One Year,46
+6164-HAQTX,0,0.027806347,0.003937008,53.95,Payment Method,Male,30-50,No,0,Two Year,71
+0799-DDIHE,0,0.0040084044,0.0,46.3,Contract,Female,<30,Yes,1,Month-to-Month,15
+3104-OWCGK,1,0.4284483,0.3,90.95,Streaming Music,Male,<30,Yes,0,One Year,60
+9770-LXDBK,0,0.4940971,0.3,20.4,Contract,Female,30-50,No,0,Month-to-Month,3
+8734-FNWVH,0,0.012813594,0.003937008,59.7,Contract,Male,<30,Yes,1,Month-to-Month,31
+0691-IFBQW,1,0.3748598,0.3,110.0,Monthly Charge,Female,50+,No,0,One Year,46
+4484-CGXFK,1,0.7922311,0.64,55.3,Contract,Female,30-50,No,0,Month-to-Month,3
+6088-BXMRG,0,0.21933606,0.125,98.85,Contract,Female,50+,Yes,1,Month-to-Month,32
+4201-JMNGR,1,0.95876324,0.9230769,55.8,Contract,Female,50+,No,0,Month-to-Month,1
+9122-UMROB,0,0.38907132,0.3,20.3,Contract,Male,<30,No,0,Month-to-Month,1
+6732-VAILE,0,0.0041835965,0.0,85.95,Internet Type,Male,30-50,Yes,0,Two Year,70
+3915-ODIYG,0,0.13934977,0.125,71.75,Payment Method,Male,50+,No,0,One Year,60
+5318-YKDPV,0,0.19646937,0.125,79.15,Online Backup,Male,50+,Yes,0,Two Year,43
+7813-ZGGAW,0,0.13830937,0.125,96.6,Monthly Charge,Male,50+,No,0,Two Year,31
+5087-SUURX,1,0.9060012,0.75,39.05,Contract,Female,30-50,Yes,0,Month-to-Month,18
+6521-YYTYI,1,0.9660769,0.95,93.3,Contract,Male,50+,No,0,Month-to-Month,1
+3951-NJCVI,0,0.04076247,0.003937008,95.05,Monthly Charge,Female,50+,Yes,0,One Year,42
+8091-TTVAX,0,0.08080417,0.11594203,100.35,Monthly Charge,Male,30-50,Yes,0,One Year,58
+1167-OYZJF,0,0.00737298,0.003937008,20.05,Paperless Billing,Female,50+,Yes,0,Two Year,67
+6806-YDEUL,0,0.037396953,0.003937008,19.5,Offer,Female,50+,No,0,Two Year,6
+2072-ZVJJX,0,0.008350237,0.003937008,25.25,Payment Method,Male,30-50,Yes,0,Two Year,68
+2853-CWQFQ,0,0.6674883,0.3452381,59.55,Contract,Male,<30,No,1,Month-to-Month,1
+5150-ITWWB,0,0.25418204,0.125,94.85,Monthly Charge,Male,50+,No,0,Two Year,3
+8409-WQJUX,0,0.4287382,0.3,54.2,Online Security,Female,30-50,No,0,One Year,25
+1728-CXQBE,0,0.0063908426,0.003937008,94.25,Monthly Charge,Male,50+,Yes,0,Two Year,64
+0201-OAMXR,1,0.5236072,0.3,115.55,Monthly Charge,Female,30-50,No,0,One Year,70
+4145-UQXUQ,1,0.93409175,0.8095238,92.1,Contract,Female,50+,No,0,Month-to-Month,8
+0032-PGELS,1,0.5400877,0.3,30.5,Contract,Female,30-50,Yes,1,Month-to-Month,1
+2626-VEEWG,0,0.0019373981,0.0,19.4,Paperless Billing,Male,30-50,Yes,1,Two Year,67
+8272-ONJLV,0,0.5007696,0.3,95.7,Monthly Charge,Male,50+,No,0,One Year,12
+2603-HVKCG,0,0.8168333,0.64,101.4,Contract,Male,<30,No,0,Month-to-Month,31
+0439-IFYUN,0,0.91920036,0.8095238,74.7,Contract,Female,50+,No,0,Month-to-Month,18
+9725-SCPZG,1,0.93393314,0.8095238,90.85,Contract,Male,30-50,No,0,Month-to-Month,1
+2302-ANTDP,1,0.034247857,0.003937008,117.45,Contract,Female,50+,Yes,0,Month-to-Month,48
+0831-JNISG,0,0.00075965934,0.0,19.8,Device Protection Plan,Male,50+,Yes,1,Two Year,71
+3308-DGHKL,0,0.01690976,0.003937008,19.3,Payment Method,Male,50+,No,0,Two Year,69
+4878-BUNFV,0,0.001977601,0.0,20.7,Payment Method,Male,50+,Yes,1,Two Year,42
+8695-WDYEA,0,0.6314572,0.3452381,51.25,Contract,Male,30-50,No,0,Month-to-Month,1
+9495-REDIY,0,0.016001418,0.003937008,40.65,Paperless Billing,Male,50+,No,1,One Year,25
+7765-LWVVH,0,0.0010109855,0.0,95.1,Monthly Charge,Female,30-50,Yes,1,Two Year,72
+5386-THSLQ,0,0.38178447,0.3,45.55,Online Security,Female,50+,Yes,0,One Year,66
+2542-HYGIQ,0,0.4226892,0.3,19.95,Contract,Female,50+,No,0,Month-to-Month,1
+8903-WMRNW,0,0.2095136,0.125,101.75,Monthly Charge,Female,50+,Yes,0,Month-to-Month,15
+7113-HIPFI,0,0.0012148184,0.0,65.85,Internet Type,Male,50+,Yes,1,Two Year,66
+5074-FBGHB,0,0.50273895,0.3,104.65,Monthly Charge,Male,30-50,No,0,One Year,64
+7114-AEOZE,0,0.035372246,0.003937008,19.85,Payment Method,Female,50+,No,0,Two Year,60
+2478-EEWWM,0,0.72435284,0.3452381,44.3,Contract,Male,<30,Yes,0,Month-to-Month,59
+1112-CUNAO,1,0.9116251,0.8095238,89.85,Contract,Female,50+,No,0,Month-to-Month,15
+3892-NXAZG,0,0.010098949,0.003937008,114.05,Monthly Charge,Male,50+,Yes,1,Two Year,72
+2001-EWBQU,0,0.2632082,0.125,104.7,Monthly Charge,Female,<30,No,0,Two Year,60
+4088-YLDSU,1,0.8420293,0.64,104.15,Monthly Charge,Male,<30,Yes,0,One Year,55
+9391-EOYLI,1,0.9758066,1.0,80.45,Contract,Male,50+,Yes,0,Month-to-Month,12
+1218-VKFPE,1,0.43584782,0.3,19.0,Contract,Female,30-50,Yes,0,Month-to-Month,12
+7246-ZGQDF,0,0.7032302,0.3452381,54.5,Contract,Female,50+,No,1,Month-to-Month,1
+8148-BPLZQ,0,0.356873,0.2857143,49.8,Contract,Male,30-50,No,0,Month-to-Month,34
+0392-BZIUW,0,0.018668396,0.003937008,105.0,Monthly Charge,Female,30-50,Yes,0,Two Year,72
+2314-TNDJQ,0,0.010649401,0.003937008,55.65,Streaming Music,Female,<30,Yes,1,Two Year,72
+6400-BWQKW,1,0.7680103,0.5185185,79.05,Contract,Female,50+,No,0,Month-to-Month,6
+4210-QFJMF,1,0.9460611,0.8095238,79.15,Contract,Female,30-50,No,0,Month-to-Month,4
+4229-CZMLL,1,0.84386486,0.64,74.9,Contract,Male,30-50,No,0,Month-to-Month,6
+5696-CEIQJ,0,0.0048012603,0.0,103.15,Monthly Charge,Male,30-50,Yes,1,Two Year,67
+1410-RSCMR,0,0.36422706,0.2857143,71.35,Contract,Male,30-50,Yes,1,Month-to-Month,7
+5073-WXOYN,1,0.4857588,0.3,50.8,Contract,Female,50+,No,0,Month-to-Month,60
+6619-RPLQZ,0,0.0031762996,0.0,20.85,Payment Method,Female,<30,Yes,1,Two Year,45
+0383-CLDDA,0,0.033905882,0.003937008,85.35,Paperless Billing,Female,30-50,No,0,Two Year,69
+5712-PTIWW,1,0.8433094,0.64,79.85,Contract,Male,30-50,No,0,Month-to-Month,2
+3195-TQDZX,0,0.21571441,0.125,20.25,Contract,Male,<30,No,0,Month-to-Month,3
+0411-EZJZE,0,0.7115402,0.3452381,60.25,Contract,Female,50+,No,0,Month-to-Month,3
+2931-FSOHN,0,0.9582066,0.9230769,59.9,Contract,Male,50+,No,0,Month-to-Month,13
+5197-LQXXH,0,0.0022240249,0.0,83.3,Online Security,Female,50+,Yes,0,Two Year,71
+7244-QWYHG,0,0.07721467,0.11594203,44.45,Payment Method,Male,<30,Yes,0,One Year,50
+7893-IXHRQ,1,0.6842792,0.3452381,20.55,Contract,Male,50+,No,0,Month-to-Month,1
+4732-RRJZC,0,0.004158427,0.0,20.25,Contract,Male,30-50,Yes,1,Month-to-Month,7
+0853-NWIFK,0,0.51362526,0.3,100.3,Monthly Charge,Female,<30,No,0,One Year,45
+1226-JZNKR,0,0.34440634,0.2857143,19.8,Payment Method,Female,<30,Yes,0,One Year,8
+8181-YHCMF,0,0.0033479086,0.0,60.3,Online Security,Female,30-50,Yes,0,Two Year,68
+1663-MHLHE,0,0.38714212,0.3,19.2,Contract,Male,30-50,No,0,Month-to-Month,1
+0388-EOPEX,1,0.9287616,0.8095238,74.4,Contract,Female,<30,Yes,0,Month-to-Month,2
+2860-RANUS,1,0.8262503,0.64,85.8,Contract,Female,50+,No,0,Month-to-Month,20
+7025-WCBNE,0,0.050222047,0.003937008,59.6,Online Security,Male,50+,No,0,Two Year,47
+8752-GHJFU,0,0.0047995127,0.0,92.0,Paperless Billing,Male,50+,Yes,0,One Year,71
+1769-GRUIK,0,0.46780488,0.3,71.1,Contract,Female,<30,No,0,Month-to-Month,18
+4430-UZIPO,1,0.9456399,0.8095238,36.85,Contract,Male,30-50,No,0,Month-to-Month,3
+4452-QIIEB,0,0.27820098,0.125,43.9,Contract,Male,30-50,No,0,Month-to-Month,7
+6218-KNUBD,0,0.64232796,0.3452381,59.45,Contract,Male,50+,No,0,Month-to-Month,6
+4023-RTIQM,0,0.015820544,0.003937008,50.4,Premium Tech Support,Female,50+,Yes,0,One Year,31
+7318-EIVKO,0,0.6279385,0.3452381,59.25,Contract,Male,30-50,No,0,Month-to-Month,8
+6393-WRYZE,1,0.9376519,0.8095238,97.65,Contract,Female,30-50,Yes,0,Month-to-Month,34
+4010-YLMVT,0,0.5412452,0.3,106.6,Monthly Charge,Female,<30,No,0,Month-to-Month,56
+7771-CFQRQ,0,0.020045985,0.003937008,63.8,Online Security,Female,30-50,Yes,1,Two Year,47
+2207-NHRJK,1,0.8287442,0.64,50.8,Contract,Male,50+,No,0,Month-to-Month,1
+5135-GRQJV,0,0.03206558,0.003937008,114.5,Monthly Charge,Male,50+,Yes,0,Two Year,72
+4791-QRGMF,1,0.88605744,0.7297297,99.5,Monthly Charge,Male,30-50,Yes,0,One Year,59
+7872-BAAZR,0,0.0031418009,0.0,19.55,Payment Method,Female,30-50,Yes,1,One Year,53
+9184-GALIL,0,0.0021801663,0.0,20.45,Contract,Female,<30,Yes,1,Month-to-Month,38
+0906-QVPMS,0,0.012472709,0.003937008,115.15,Monthly Charge,Male,<30,Yes,0,Two Year,72
+3398-FSHON,1,0.9798029,1.0,91.3,Contract,Female,50+,No,0,Month-to-Month,12
+2863-IMQDR,0,0.08458896,0.11594203,89.65,Streaming TV,Female,50+,No,0,Two Year,61
+1930-WNXSB,0,0.37703767,0.3,92.85,Contract,Male,30-50,Yes,1,Month-to-Month,58
+3092-IGHWF,1,0.65306324,0.3452381,87.4,Online Security,Male,30-50,Yes,0,One Year,67
+0320-DWVTU,0,0.05880154,0.11594203,99.5,Monthly Charge,Female,30-50,No,0,Two Year,53
+7075-BNDVQ,0,0.34676906,0.2857143,35.0,Contract,Female,30-50,No,0,Month-to-Month,4
+0422-OHQHQ,0,0.0113233,0.003937008,20.55,Device Protection Plan,Female,<30,Yes,0,One Year,15
+3569-JFODW,0,0.0039670644,0.0,90.95,Streaming Music,Female,<30,Yes,1,Two Year,72
+1363-TXLSL,1,0.9869959,1.0,70.3,Contract,Male,50+,Yes,0,Month-to-Month,1
+3556-BVQGL,0,0.013997063,0.003937008,20.0,Paperless Billing,Female,<30,Yes,0,One Year,20
+5196-SGOAK,1,0.92189974,0.8095238,75.7,Contract,Female,30-50,No,0,Month-to-Month,1
+6777-TGHTM,1,0.46026796,0.3,106.95,Monthly Charge,Female,30-50,No,0,One Year,53
+2911-WDXMV,0,0.26724517,0.125,80.55,Contract,Male,<30,No,1,Month-to-Month,18
+8780-IXSTS,1,0.9759896,1.0,90.1,Contract,Female,50+,No,0,Month-to-Month,6
+6923-AQONU,0,0.016359191,0.003937008,20.9,Device Protection Plan,Male,30-50,Yes,1,Two Year,23
+9667-EQRXU,1,0.83102816,0.64,40.3,Contract,Female,50+,No,0,Month-to-Month,30
+9258-CNWAC,0,0.012703784,0.003937008,113.65,Monthly Charge,Female,<30,Yes,1,Two Year,71
+7673-LPRNY,0,0.17509589,0.125,78.55,Streaming TV,Female,30-50,No,0,One Year,23
+3209-ZPKFI,0,0.19674323,0.125,54.25,Contract,Male,<30,Yes,1,Month-to-Month,47
+7219-TLZHO,0,0.36618266,0.2857143,20.85,Contract,Female,<30,Yes,1,Month-to-Month,4
+6035-RIIOM,0,0.23598182,0.125,97.2,Monthly Charge,Female,30-50,No,0,Two Year,54
+7599-FKVXZ,1,0.88648516,0.7297297,106.15,Monthly Charge,Male,50+,Yes,0,Month-to-Month,42
+9153-BTBVV,0,0.048491176,0.003937008,25.0,Payment Method,Female,50+,Yes,0,Two Year,71
+6402-EJMWF,0,0.5783767,0.3452381,55.3,Contract,Male,30-50,No,0,Month-to-Month,4
+2740-JFBOK,0,0.3083085,0.22222222,24.0,Contract,Male,30-50,No,0,Month-to-Month,10
+5353-WILCI,0,0.34639457,0.2857143,56.05,Contract,Female,50+,No,0,Month-to-Month,28
+2525-GVKQU,0,0.007791336,0.003937008,20.6,Streaming Movies,Female,50+,No,0,Two Year,60
+4009-ALQFH,1,0.693789,0.3452381,99.5,Contract,Female,30-50,No,0,Month-to-Month,25
+5567-WSELE,1,0.99097276,1.0,94.6,Contract,Male,50+,Yes,0,Month-to-Month,3
+8184-WMOFI,0,0.21764943,0.125,71.4,Streaming Music,Male,30-50,Yes,0,One Year,62
+4369-HTUIF,1,0.8687101,0.7297297,85.15,Contract,Male,50+,No,0,Month-to-Month,6
+8111-BKVDS,0,0.58480793,0.3452381,40.7,Contract,Female,30-50,No,0,Month-to-Month,10
+1475-VWVDO,0,0.6919958,0.3452381,74.9,Contract,Male,50+,No,0,Month-to-Month,7
+4304-TSPVK,0,0.011881632,0.003937008,114.9,Monthly Charge,Female,30-50,Yes,0,Two Year,68
+7619-PLRLP,0,0.08908764,0.11594203,74.1,Premium Tech Support,Female,30-50,Yes,0,One Year,53
+4322-RCYMT,1,0.76461864,0.5185185,75.8,Online Security,Male,50+,Yes,0,One Year,68
+0222-CNVPT,0,0.07231491,0.11594203,48.8,Streaming TV,Male,50+,No,0,Two Year,52
+4895-TMWIR,1,0.97560453,1.0,19.95,Contract,Male,50+,Yes,0,Month-to-Month,11
+8218-FFJDS,0,0.002891564,0.0,86.4,Streaming Music,Female,<30,Yes,0,Two Year,72
+5537-UXXVS,0,0.35019344,0.2857143,19.25,Contract,Female,30-50,Yes,0,Month-to-Month,20
+4912-PIGUY,0,0.93693095,0.8095238,84.6,Contract,Female,30-50,No,0,Month-to-Month,1
+0015-UOCOJ,0,0.05361678,0.003937008,48.2,Offer,Female,50+,No,0,Two Year,7
+3858-XHYJO,0,0.16587657,0.125,105.75,Monthly Charge,Female,<30,Yes,0,One Year,40
+4815-GBTCD,0,0.94999564,0.9230769,25.15,Contract,Female,50+,Yes,0,Month-to-Month,4
+0742-MOABM,1,0.71429527,0.3452381,50.05,Contract,Male,50+,Yes,0,Month-to-Month,4
+4451-RWASJ,0,0.004153928,0.0,19.5,Paperless Billing,Male,30-50,Yes,1,One Year,15
+3292-PBZEJ,0,0.07871672,0.11594203,111.4,Monthly Charge,Male,50+,No,0,Two Year,11
+8710-YGLWG,0,0.81862855,0.64,44.9,Contract,Male,30-50,No,0,Month-to-Month,1
+9369-XFEHK,1,0.97912896,1.0,80.6,Contract,Female,50+,Yes,0,Month-to-Month,33
+9853-JFZDU,0,0.02152794,0.003937008,56.85,Contract,Female,<30,Yes,0,Month-to-Month,35
+6199-IPCAO,0,0.0011418588,0.0,26.1,Multiple Lines,Female,50+,Yes,1,Two Year,29
+8400-WZICQ,0,0.005181979,0.0,55.7,Contract,Female,30-50,Yes,1,Month-to-Month,55
+6142-VSJQO,1,0.5557993,0.3,44.35,Contract,Female,<30,Yes,1,Month-to-Month,1
+5338-YHWYT,0,0.018564766,0.003937008,61.45,Streaming Movies,Male,30-50,No,1,Two Year,37
+8999-BOHSE,1,0.9152118,0.8095238,89.7,Contract,Female,50+,No,0,Month-to-Month,11
+8461-EFQYM,0,0.062366623,0.11594203,24.25,Payment Method,Female,30-50,No,0,One Year,38
+4391-RESHN,1,0.72753394,0.3452381,104.05,Monthly Charge,Male,30-50,No,0,Month-to-Month,23
+0980-PVMRC,0,0.16752505,0.125,50.85,Contract,Female,<30,Yes,1,Month-to-Month,40
+2884-GBPFB,1,0.29746705,0.22222222,70.3,Contract,Female,50+,Yes,0,Month-to-Month,35
+5649-RXQTV,0,0.6080297,0.3452381,99.0,Contract,Male,30-50,No,0,Month-to-Month,51
+2055-BFOCC,0,0.34149018,0.2857143,84.0,Streaming Music,Male,50+,Yes,0,One Year,63
+9385-EHGDO,0,0.0021908716,0.0,19.85,Paperless Billing,Female,30-50,Yes,1,Two Year,35
+1395-OFUWC,0,0.016940616,0.003937008,29.3,Contract,Male,30-50,Yes,1,Month-to-Month,43
+1622-HSHSF,0,0.39523005,0.3,19.55,Contract,Female,30-50,No,0,Month-to-Month,1
+9659-QEQSY,0,0.51008344,0.3,115.65,Contract,Female,<30,No,0,Month-to-Month,45
+5076-YVXCM,0,0.34518299,0.2857143,83.4,Contract,Male,50+,No,0,Month-to-Month,51
+8854-CCVSQ,1,0.7029224,0.3452381,80.65,Contract,Male,50+,No,0,Month-to-Month,18
+3703-VAVCL,1,0.8959971,0.7297297,90.0,Contract,Male,50+,Yes,0,Month-to-Month,2
+5057-LCOUI,1,0.55024356,0.3,50.75,Contract,Female,30-50,No,0,Month-to-Month,39
+0307-BCOPK,0,0.03027168,0.003937008,19.05,Device Protection Plan,Female,50+,No,0,One Year,16
+1689-MRZQR,1,0.83134866,0.64,78.3,Contract,Male,30-50,Yes,0,Month-to-Month,34
+0689-DSXGL,0,0.029575028,0.003937008,85.8,Contract,Female,50+,Yes,1,Month-to-Month,52
+9499-XPZXM,0,0.0022809848,0.0,64.75,Payment Method,Female,30-50,Yes,0,Two Year,72
+8022-BECSI,0,0.017260855,0.003937008,19.6,Device Protection Plan,Male,50+,No,0,One Year,22
+6464-KEXXH,0,0.5060306,0.3,25.25,Contract,Male,50+,No,0,Month-to-Month,8
+8734-DKSTZ,0,0.30882978,0.23759376,85.95,Contract,Female,<30,Yes,1,Month-to-Month,10
+0958-YHXGP,0,0.5441963,0.3,69.9,Contract,Female,<30,No,0,Month-to-Month,7
+9732-EQMWY,0,0.92131835,0.8095238,99.4,Monthly Charge,Female,<30,Yes,0,Month-to-Month,49
+7511-YMXVQ,1,0.8807832,0.7297297,45.4,Contract,Male,50+,No,0,Month-to-Month,9
+7472-EQOAV,0,0.008688425,0.003937008,86.7,Paperless Billing,Male,50+,Yes,1,One Year,71
+5312-IRCFR,0,0.0011360581,0.0,92.85,Streaming Music,Female,<30,Yes,1,One Year,64
+6595-YGXIT,1,0.8230148,0.64,88.95,Contract,Male,50+,No,0,Month-to-Month,25
+1205-WNWPJ,1,0.4848895,0.3,59.5,Contract,Female,50+,No,0,Month-to-Month,7
+2954-PIBKO,0,0.0034055712,0.0,64.15,Internet Type,Female,50+,Yes,0,Two Year,69
+8519-QJGJD,1,0.6032514,0.3452381,75.35,Contract,Female,30-50,No,0,Month-to-Month,14
+5656-MJEFC,0,0.009342178,0.003937008,48.15,Internet Type,Male,30-50,Yes,0,Two Year,42
+6234-PFPXL,0,0.14125127,0.125,95.9,Monthly Charge,Male,30-50,Yes,0,Month-to-Month,22
+4987-GQWPO,0,0.52078545,0.3,25.1,Contract,Male,30-50,No,0,Month-to-Month,17
+3473-XIIIT,1,0.9771005,1.0,100.0,Monthly Charge,Female,50+,Yes,0,Month-to-Month,16
+8267-ZNYVZ,1,0.4836885,0.3,103.75,Monthly Charge,Female,30-50,Yes,0,One Year,33
+7663-YJHSN,0,0.0021184303,0.0,103.95,Monthly Charge,Female,30-50,Yes,0,Two Year,72
+9313-CDOGY,0,0.060562696,0.11594203,19.6,Contract,Male,30-50,Yes,1,Month-to-Month,38
+3082-VQXNH,0,0.8437181,0.64,29.8,Contract,Male,50+,Yes,0,Month-to-Month,3
+6849-OYAMU,1,0.7623195,0.5185185,100.0,Monthly Charge,Male,50+,Yes,0,One Year,19
+8065-BVEPF,0,0.13769414,0.125,99.1,Monthly Charge,Male,50+,No,0,Two Year,65
+7249-WBIYX,1,0.96911365,0.95,85.6,Contract,Male,50+,Yes,0,Month-to-Month,10
+1135-HIORI,0,0.006715087,0.003937008,111.45,Monthly Charge,Female,30-50,Yes,1,One Year,64
+9518-IMLHK,0,0.4811902,0.3,72.45,Contract,Male,30-50,No,0,Month-to-Month,31
+4800-CZMPC,1,0.85282296,0.64,103.25,Monthly Charge,Female,<30,Yes,0,One Year,48
+8622-ZLFKO,0,0.94967014,0.9230769,90.75,Contract,Female,50+,Yes,0,Month-to-Month,6
+8100-PNJMH,0,0.01480683,0.003937008,88.85,Internet Type,Male,30-50,Yes,0,Two Year,68
+4735-ASGMA,1,0.8080028,0.64,98.35,Contract,Male,50+,No,0,Month-to-Month,26
+0575-CUQOV,0,0.020869065,0.003937008,97.95,Monthly Charge,Male,50+,Yes,0,One Year,60
+4747-LCAQL,0,0.5190559,0.3,79.0,Contract,Male,<30,No,0,Month-to-Month,25
+5003-OKNNK,0,0.00093867397,0.0,20.35,Device Protection Plan,Female,30-50,Yes,1,One Year,15
+2642-MAWLJ,0,0.00051671633,0.0,20.25,Payment Method,Female,<30,Yes,1,Two Year,36
+4915-BFSXL,0,0.00031274848,0.0,68.95,Premium Tech Support,Male,30-50,Yes,1,Two Year,70
+4139-SUGLD,1,0.13027875,0.125,35.4,Contract,Male,30-50,Yes,1,Month-to-Month,31
+8606-OEGQZ,0,0.012908869,0.003937008,25.3,Multiple Lines,Female,30-50,No,1,Two Year,18
+6522-OIQSX,0,0.007852898,0.003937008,54.95,Internet Type,Female,50+,Yes,1,Two Year,69
+3722-WPXTK,1,0.9369596,0.8095238,88.35,Contract,Male,<30,No,0,Month-to-Month,1
+9866-QEVEE,1,0.759384,0.5185185,86.0,Contract,Male,50+,No,0,Month-to-Month,19
+4439-JMPMT,1,0.9550088,0.9230769,85.75,Contract,Female,30-50,Yes,0,Month-to-Month,5
+3525-DVKFN,0,0.03675903,0.003937008,19.4,Device Protection Plan,Female,50+,No,0,Two Year,17
+7181-OQCUT,0,0.6727798,0.3452381,103.85,Monthly Charge,Male,50+,No,0,Month-to-Month,21
+6827-IEAUQ,0,0.026268635,0.003937008,66.15,Num_Internet_Addons,Female,30-50,Yes,0,One Year,27
+4828-FAZPK,0,0.4825611,0.3,79.95,Contract,Female,30-50,Yes,1,Month-to-Month,16
+7905-NJMXS,0,0.062185273,0.11594203,64.2,Payment Method,Male,50+,Yes,0,Two Year,7
+9780-FKVVF,0,0.50876975,0.3,59.15,Contract,Male,50+,No,0,Month-to-Month,6
+4693-VWVBO,0,0.32880318,0.2857143,19.55,Contract,Female,50+,No,0,Month-to-Month,3
+0253-ZTEOB,0,0.011554408,0.003937008,79.65,Online Security,Female,30-50,Yes,1,Two Year,48
+4958-GZWIY,1,0.74328786,0.5,0.0,Contract,Male,50+,Yes,0,Month-to-Month,7
+9053-EJUNL,0,0.5857169,0.3452381,89.2,Contract,Male,30-50,No,0,Month-to-Month,41
+7799-LGRDP,0,0.028509544,0.003937008,25.7,Multiple Lines,Female,30-50,No,0,Two Year,43
+8066-POXGX,1,0.635631,0.3452381,0.0,Contract,Female,<30,No,0,Month-to-Month,13
+7826-VVKWT,0,0.0037549394,0.0,96.55,Monthly Charge,Female,50+,Yes,1,Two Year,24
+3688-FTHLT,0,0.6396267,0.3452381,63.05,Contract,Female,50+,No,0,Month-to-Month,16
+6480-YAGIY,0,0.29781,0.22222222,112.2,Monthly Charge,Male,50+,No,0,One Year,45
+5736-YEJAX,0,0.022802785,0.003937008,79.45,Paperless Billing,Male,<30,No,0,Two Year,69
+1431-AIDJQ,0,0.024006769,0.003937008,82.1,Internet Type,Male,30-50,Yes,1,Two Year,33
+9208-OLGAQ,0,0.059886023,0.11594203,84.95,Online Security,Female,50+,No,0,Two Year,18
+9501-UKKNL,0,0.54932785,0.3,51.7,Contract,Male,30-50,No,0,Month-to-Month,59
+4002-BQWPQ,0,0.46921134,0.3,81.75,Contract,Male,50+,No,0,Month-to-Month,25
+0810-BDHAW,0,0.046738066,0.003937008,78.4,Streaming Music,Female,50+,Yes,0,One Year,24
+6345-ULYRW,1,0.4985795,0.3,88.4,Internet Type,Male,50+,Yes,0,One Year,44
+1501-SGHBW,1,0.320917,0.2857143,45.85,Contract,Male,30-50,No,0,Month-to-Month,2
+5287-QWLKY,1,0.66163605,0.3452381,105.1,Contract,Male,50+,Yes,0,Month-to-Month,71
+6762-QVYJO,0,0.0012964155,0.0,59.75,Streaming Music,Female,<30,Yes,1,Two Year,58
+4111-BNXIF,0,0.20896609,0.125,59.55,Streaming Music,Female,<30,Yes,0,Two Year,67
+8908-NMQTX,0,0.01660293,0.003937008,65.6,Streaming TV,Male,30-50,No,0,Two Year,72
+4910-GMJOT,1,0.9550739,0.9230769,94.6,Contract,Female,50+,No,0,Month-to-Month,1
+2359-QWQUL,1,0.74580723,0.5,104.7,Monthly Charge,Female,30-50,Yes,0,One Year,39
+9367-TCUYN,0,0.20581266,0.125,20.1,Contract,Female,<30,No,0,Month-to-Month,12
+7018-WBJNK,0,0.32797906,0.2857143,78.3,Contract,Male,50+,No,1,Month-to-Month,13
+5575-TPIZQ,0,0.27038592,0.125,89.15,Contract,Male,<30,No,0,Month-to-Month,46
+5382-SOYZL,0,0.84040165,0.64,95.1,Contract,Male,30-50,No,0,Month-to-Month,22
+9488-FVZCC,0,0.0008027217,0.0,79.5,Paperless Billing,Female,30-50,Yes,1,Two Year,72
+1937-OTUKY,0,0.19479463,0.125,98.2,Monthly Charge,Female,30-50,Yes,0,Two Year,72
+3284-SVCRO,0,0.0039634597,0.0,25.5,Multiple Lines,Female,30-50,Yes,0,Two Year,45
+9938-PRCVK,0,0.037842628,0.003937008,19.7,Payment Method,Female,30-50,Yes,1,Two Year,41
+8677-HDZEE,0,0.40005165,0.3,105.45,Monthly Charge,Female,30-50,No,0,Month-to-Month,56
+8979-CAMGB,0,0.5307217,0.3,102.1,Monthly Charge,Male,50+,No,0,One Year,64
+4484-GLZOU,1,0.1948176,0.125,105.05,Monthly Charge,Female,<30,Yes,0,Month-to-Month,52
+7601-GNDYK,0,0.012170904,0.003937008,19.6,Device Protection Plan,Male,50+,Yes,1,Two Year,35
+8305-VHZBZ,1,0.6894067,0.3452381,20.2,Contract,Male,50+,No,0,Month-to-Month,1
+5215-LNLDJ,0,0.1735526,0.125,0.0,Contract,Female,<30,Yes,1,Month-to-Month,7
+6353-BRMMA,0,0.042371556,0.003937008,104.1,Monthly Charge,Female,50+,Yes,1,Month-to-Month,54
+2273-QCKXA,0,0.5537794,0.3,49.05,Contract,Male,30-50,No,0,Month-to-Month,1
+4102-HLENU,0,0.008289375,0.003937008,65.65,Premium Tech Support,Female,50+,Yes,0,Two Year,67
+5099-BAILX,1,0.9513084,0.9230769,110.75,Contract,Male,50+,Yes,0,Month-to-Month,43
+5995-LFTLE,0,0.02041623,0.003937008,25.3,Paperless Billing,Male,30-50,No,0,Two Year,58
+4059-IIEBK,0,0.6992152,0.3452381,78.55,Contract,Female,50+,No,0,Month-to-Month,7
+2475-MROZF,0,0.5607578,0.3452381,95.0,Contract,Male,30-50,No,0,Month-to-Month,30
+2710-WYVXG,0,0.034634452,0.003937008,71.1,Streaming Music,Female,30-50,No,0,Two Year,3
+7157-SMCFK,0,0.0076420903,0.003937008,19.75,Payment Method,Male,30-50,No,1,Two Year,61
+3190-XFANI,1,0.45920217,0.3,100.6,Monthly Charge,Male,30-50,No,0,One Year,49
+0386-CWRGM,0,0.00117223,0.0,19.4,Streaming Movies,Female,50+,Yes,1,Two Year,46
+3566-HJGPK,0,0.9352245,0.8095238,45.55,Contract,Male,50+,No,0,Month-to-Month,1
+5442-BHQNG,0,0.8504498,0.64,70.35,Contract,Female,30-50,No,0,Month-to-Month,2
+3506-LCJDC,1,0.5130336,0.3,19.95,Contract,Male,50+,Yes,1,Month-to-Month,1
+6339-RZCBJ,0,0.03200835,0.003937008,78.9,Online Security,Male,30-50,No,0,Two Year,48
+6579-JPICP,0,0.72909147,0.3452381,20.4,Contract,Male,30-50,No,0,Month-to-Month,1
+7351-MHQVU,0,0.306911,0.22222222,50.95,Contract,Female,30-50,No,0,Month-to-Month,6
+4636-JGAAI,0,0.06601008,0.11594203,88.85,Contract,Male,<30,Yes,0,Month-to-Month,34
+1984-GPTEH,0,0.17113183,0.125,25.15,Contract,Female,30-50,No,0,Month-to-Month,29
+6956-SMUCM,1,0.86403763,0.64,99.0,Contract,Female,<30,No,0,Month-to-Month,3
+3709-OIJEA,0,0.10403821,0.125,0.0,Online Security,Male,50+,No,0,One Year,26
+0336-PIKEI,0,0.0034991496,0.0,74.4,Payment Method,Male,50+,Yes,0,Two Year,72
+1459-QNFQT,0,0.058058605,0.11594203,59.5,Streaming Music,Male,<30,Yes,0,Two Year,70
+0224-NIJLP,0,0.020891627,0.003937008,20.15,Offer,Male,30-50,Yes,1,Two Year,8
+9906-NHHVC,0,0.053513695,0.003937008,53.5,Internet Type,Female,50+,No,0,Two Year,65
+4829-AUOAX,1,0.865054,0.64,96.05,Monthly Charge,Female,50+,No,0,Month-to-Month,46
+0680-DFNNY,1,0.9661431,0.95,101.1,Contract,Male,50+,Yes,0,Month-to-Month,15
+3207-OYBWH,1,0.93283695,0.8095238,95.25,Contract,Male,50+,Yes,0,Month-to-Month,57
+6888-SBYAI,0,0.7624214,0.5185185,50.7,Contract,Male,50+,No,0,Month-to-Month,1
+4277-BWBML,0,0.002614128,0.0,19.95,Payment Method,Male,30-50,Yes,1,Two Year,72
+4342-HFXWS,0,0.003433377,0.0,69.7,Payment Method,Female,<30,Yes,1,One Year,48
+7710-JSYOA,0,0.023677161,0.003937008,93.3,Paperless Billing,Female,50+,Yes,1,Two Year,69
+5893-PYOLZ,0,0.056788918,0.003937008,81.8,Online Security,Male,50+,No,0,Two Year,56
+7560-QRBXH,0,0.11322245,0.125,19.95,Payment Method,Female,30-50,No,0,One Year,48
+7503-MIOGA,0,0.029485391,0.003937008,89.85,Internet Type,Female,50+,Yes,0,Two Year,72
+4785-FCIFB,0,0.0010513444,0.0,24.4,Payment Method,Female,<30,Yes,0,Two Year,61
+9443-JUBUO,0,0.0006880649,0.0,65.25,Streaming Music,Male,<30,Yes,1,Two Year,72
+0306-JAELE,1,0.9332151,0.8095238,96.1,Contract,Male,50+,No,0,Month-to-Month,5
+6048-QBXKL,0,0.92200226,0.8095238,56.55,Contract,Female,50+,No,0,Month-to-Month,2
+9173-IVZVP,0,0.010872785,0.003937008,20.9,Device Protection Plan,Female,30-50,Yes,1,Two Year,53
+2604-IJPDU,0,0.74479336,0.5,96.55,Monthly Charge,Female,30-50,Yes,0,Month-to-Month,20
+3258-ZKPAI,0,0.0013172784,0.0,116.6,Monthly Charge,Male,<30,Yes,1,Two Year,72
+2408-PSJVE,0,0.23349504,0.125,0.0,Contract,Male,30-50,Yes,1,Month-to-Month,44
+6365-HITVU,0,0.0027318709,0.0,87.25,Internet Type,Female,<30,Yes,1,Two Year,71
+1972-XMUWV,0,0.007979471,0.003937008,59.8,Online Security,Female,30-50,Yes,0,Two Year,65
+3452-SRFEG,0,0.61697453,0.3452381,74.6,Contract,Male,30-50,No,0,Month-to-Month,49
+1099-BTKWT,0,0.026921777,0.003937008,54.4,Streaming Music,Female,50+,Yes,0,One Year,68
+3745-HRPHI,0,0.018807722,0.003937008,54.65,Online Security,Male,30-50,Yes,1,Two Year,66
+6242-SGYTS,0,0.0051362305,0.0,94.95,Monthly Charge,Male,<30,Yes,1,One Year,62
+6974-DAFLI,0,0.004318785,0.0,19.7,Payment Method,Female,50+,Yes,0,One Year,55
+2091-MJTFX,1,0.11285107,0.125,51.2,Contract,Female,50+,Yes,1,Month-to-Month,30
+6807-SIWJI,0,0.51874465,0.3,104.85,Monthly Charge,Male,30-50,No,0,One Year,38
+2023-VQFDL,0,0.2441274,0.125,19.0,Contract,Male,30-50,No,0,Month-to-Month,18
+2157-MXBJS,1,0.5460397,0.3,75.3,Streaming Music,Male,<30,Yes,0,One Year,13
+2609-IAICY,1,0.94053644,0.8095238,77.15,Contract,Female,30-50,No,0,Month-to-Month,1
+3496-LFSZU,0,0.8743491,0.7297297,70.5,Contract,Male,30-50,Yes,0,Month-to-Month,4
+9337-SRRNI,0,0.0075272876,0.003937008,25.3,Multiple Lines,Male,50+,No,1,Two Year,66
+9741-YLNTD,0,0.7348509,0.4,87.95,Contract,Male,30-50,No,0,Month-to-Month,6
+6927-WTFIV,1,0.8812868,0.7297297,71.3,Contract,Male,50+,No,0,Month-to-Month,20
+7184-LRUUR,0,0.092444815,0.11594203,65.25,Online Security,Female,<30,No,0,One Year,22
+6952-OMNWB,0,0.011813844,0.003937008,80.35,Online Security,Male,50+,Yes,0,One Year,68
+0455-ENTCR,0,0.2340044,0.125,85.25,Streaming Music,Male,50+,Yes,0,Two Year,66
+6891-JPYFF,0,0.2687536,0.125,105.25,Monthly Charge,Female,50+,Yes,1,Month-to-Month,48
+1057-FOGLZ,0,0.12703583,0.125,19.65,Contract,Female,30-50,No,0,Month-to-Month,18
+3716-UVSPD,0,0.7789165,0.5185185,0.0,Contract,Male,50+,No,0,Month-to-Month,1
+6362-QHAFM,0,0.91192615,0.8095238,108.3,Monthly Charge,Male,50+,Yes,0,One Year,42
+7359-WWYJV,0,0.031843763,0.003937008,114.45,Monthly Charge,Male,50+,Yes,0,Two Year,72
+9494-BDNNC,0,0.63091564,0.3452381,95.3,Monthly Charge,Male,30-50,Yes,0,One Year,66
+3973-SKMLN,0,0.006669531,0.003937008,19.9,Paperless Billing,Male,30-50,No,0,Two Year,71
+6437-UKHMV,1,0.88066757,0.7297297,79.7,Contract,Female,30-50,No,0,Month-to-Month,7
+8224-KDLKN,0,0.0017349593,0.0,25.0,Multiple Lines,Male,<30,Yes,1,Two Year,72
+7928-VJYAB,0,0.008642437,0.003937008,90.6,Contract,Male,30-50,Yes,1,Month-to-Month,11
+0224-HJAPT,1,0.9567075,0.9230769,47.15,Contract,Male,<30,No,0,Month-to-Month,5
+1820-DJFPH,0,0.004355772,0.0,24.05,Payment Method,Female,50+,Yes,1,Two Year,72
+1814-DKOLC,0,0.28413358,0.125,25.45,Contract,Female,50+,No,0,Month-to-Month,5
+2636-ALXXZ,1,0.97603923,1.0,69.6,Contract,Female,50+,No,0,Month-to-Month,1
+5443-SCMKX,0,0.7812234,0.5185185,94.3,Monthly Charge,Female,30-50,Yes,0,One Year,58
+5897-ZYEKH,0,0.111320786,0.125,105.6,Monthly Charge,Female,50+,Yes,0,One Year,67
+4603-JANFB,1,0.956517,0.9230769,69.85,Contract,Male,50+,No,0,Month-to-Month,1
+1666-JXLKU,0,0.8519596,0.64,100.05,Contract,Female,50+,No,0,Month-to-Month,37
+3468-DRVQJ,0,0.04738681,0.003937008,70.3,Payment Method,Female,30-50,Yes,1,One Year,10
+3199-NPKCN,0,0.8162415,0.64,111.25,Monthly Charge,Female,30-50,Yes,0,One Year,67
+7998-WNZEM,0,0.013437911,0.003937008,80.6,Streaming Music,Male,50+,No,0,Two Year,71
+1850-AKQEP,0,0.124868624,0.125,20.35,Contract,Male,50+,No,1,Month-to-Month,8
+6508-NJYRO,0,0.047565572,0.003937008,18.8,Device Protection Plan,Male,30-50,Yes,0,One Year,15
+6637-KYRCV,0,0.83733624,0.64,30.5,Contract,Female,<30,Yes,1,Month-to-Month,5
+1432-FPAXX,1,0.58378357,0.3452381,30.6,Contract,Female,50+,No,0,Month-to-Month,29
+0930-EHUZA,0,0.112691045,0.125,76.35,Paperless Billing,Female,30-50,No,0,One Year,36
+3249-ZPQRG,1,0.85101986,0.64,78.45,Contract,Male,<30,No,0,Month-to-Month,4
+1845-ZLLIG,0,0.80789375,0.64,50.15,Contract,Male,30-50,No,0,Month-to-Month,1
+2924-KHUVI,0,0.05792963,0.11594203,100.55,Monthly Charge,Male,<30,Yes,0,One Year,56
+6087-YPWHO,0,0.022130052,0.003937008,68.15,Multiple Lines,Male,50+,Yes,0,Two Year,72
+6305-YLBMM,1,0.42638886,0.3,104.05,Monthly Charge,Male,50+,No,0,One Year,69
+5678-VFNEQ,0,0.011945093,0.003937008,104.1,Monthly Charge,Female,<30,Yes,0,One Year,71
+0963-ZBDRN,1,0.7031175,0.3452381,96.2,Contract,Male,30-50,No,0,Month-to-Month,32
+0195-IESCP,1,0.9033907,0.75,85.25,Contract,Male,<30,Yes,0,Month-to-Month,10
+1027-LKKQQ,0,0.0012225262,0.0,80.45,Payment Method,Female,30-50,Yes,1,Two Year,72
+9139-TWBAS,0,0.03486865,0.003937008,47.85,Premium Tech Support,Female,30-50,Yes,0,One Year,26
+2188-SXWVT,0,0.05058075,0.003937008,55.0,Premium Tech Support,Female,30-50,No,0,One Year,34
+5893-KCLGT,0,0.0017574221,0.0,19.75,Paperless Billing,Female,50+,No,1,Two Year,72
+7156-MXBJE,0,0.18779586,0.125,85.1,Streaming Music,Female,<30,No,0,One Year,43
+4686-UXDML,0,0.7660085,0.5185185,99.85,Monthly Charge,Female,<30,No,0,Month-to-Month,21
+5756-OZRIO,0,0.012020873,0.003937008,64.05,Online Security,Male,50+,Yes,0,One Year,61
+9846-GKXAS,1,0.85806483,0.64,90.8,Contract,Female,50+,No,0,Month-to-Month,9
+6960-HVYXR,1,0.8843319,0.7297297,76.0,Contract,Female,<30,No,0,Month-to-Month,1
+4013-GUXND,0,0.43574223,0.3,20.8,Contract,Male,30-50,No,0,Month-to-Month,1
+7853-WNZSY,0,0.32545978,0.2857143,19.75,Contract,Male,50+,No,0,Month-to-Month,1
+6351-SCJKT,0,0.5740588,0.3452381,41.35,Contract,Male,30-50,No,0,Month-to-Month,3
+5709-LVOEQ,0,0.006975848,0.003937008,80.85,Payment Method,Female,30-50,Yes,0,Two Year,10
+6923-EFPNL,1,0.48357677,0.3,51.75,Contract,Male,30-50,No,0,Month-to-Month,4
+1866-DIOQZ,0,0.0134411035,0.003937008,66.8,Streaming Music,Female,<30,Yes,0,One Year,71
+4868-AADLV,0,0.027892236,0.003937008,116.25,Monthly Charge,Male,50+,Yes,1,One Year,66
+8041-TMEID,0,0.5498116,0.3,108.5,Monthly Charge,Male,50+,Yes,0,Two Year,63
+4194-WHFCB,0,0.07318859,0.11594203,96.65,Contract,Female,30-50,Yes,1,Month-to-Month,59
+0822-GAVAP,1,0.79921067,0.64,34.7,Contract,Female,<30,No,0,Month-to-Month,2
+0854-UYHZD,0,0.0383926,0.003937008,19.55,Payment Method,Female,<30,Yes,1,Two Year,13
+0228-MAUWC,0,0.4634067,0.3,59.55,Contract,Male,30-50,No,0,Month-to-Month,19
+9878-TNQGW,1,0.8947751,0.7297297,80.95,Contract,Male,50+,No,0,Month-to-Month,2
+2178-PMGCJ,0,0.3747285,0.3,69.7,Contract,Male,<30,No,0,Month-to-Month,22
+4062-HBMOS,0,0.81710345,0.64,103.05,Contract,Male,30-50,No,0,Month-to-Month,52
+6402-SSEJG,0,0.32640347,0.2857143,61.05,Premium Tech Support,Female,30-50,No,0,One Year,25
+6671-NGWON,0,0.18250968,0.125,20.35,Contract,Female,30-50,No,0,Month-to-Month,7
+6199-IWKGC,0,0.07416386,0.11594203,100.25,Monthly Charge,Female,50+,Yes,0,One Year,46
+1009-IRMNA,1,0.20115064,0.125,20.0,Contract,Female,<30,No,0,Month-to-Month,7
+5378-IKEEG,1,0.87433356,0.7297297,35.75,Contract,Female,30-50,No,0,Month-to-Month,1
+0269-XFESX,0,0.021574358,0.003937008,24.35,Multiple Lines,Male,<30,Yes,1,One Year,23
+7684-XSZIY,0,0.0011108504,0.0,24.3,Payment Method,Male,50+,Yes,1,Two Year,72
+7996-BPXHY,0,0.008560047,0.003937008,25.0,Payment Method,Female,30-50,Yes,1,Two Year,13
+6620-JDYNW,0,0.38184926,0.3,60.6,Contract,Female,50+,No,0,Month-to-Month,18
+2019-HDCZY,0,0.08420421,0.11594203,102.6,Monthly Charge,Male,30-50,Yes,0,Two Year,63
+8844-TONUD,1,0.7880502,0.64,96.65,Contract,Male,50+,Yes,0,Month-to-Month,13
+9494-MRNYX,0,0.5511206,0.3,75.05,Contract,Male,<30,No,0,Month-to-Month,10
+2528-HFYZX,1,0.90788573,0.75,76.45,Contract,Male,50+,Yes,0,Month-to-Month,17
+9251-AWQGT,0,0.0043399725,0.0,20.0,Internet Service,Female,<30,Yes,1,Two Year,48
+1184-PJVDB,1,0.9605401,0.95,79.95,Contract,Male,30-50,Yes,0,Month-to-Month,10
+8871-JLMHM,0,0.01364716,0.003937008,90.2,Online Security,Female,<30,Yes,0,Two Year,68
+6867-ACCZI,0,0.01457953,0.003937008,52.5,Streaming Music,Female,30-50,Yes,1,Two Year,24
+1016-DJTSV,0,0.05959978,0.11594203,69.7,Online Security,Male,50+,No,0,Two Year,8
+2845-HSJCY,1,0.9605971,0.95,87.25,Contract,Female,30-50,Yes,0,Month-to-Month,14
+0486-LGCCH,0,0.006669282,0.003937008,19.65,Device Protection Plan,Male,30-50,Yes,1,Two Year,11
+6483-OATDN,0,0.045914657,0.003937008,51.3,Contract,Male,30-50,Yes,1,Month-to-Month,8
+7272-QDCKA,0,0.44686386,0.3,100.2,Monthly Charge,Male,30-50,No,0,One Year,28
+4710-NKCAW,0,0.0368889,0.003937008,64.4,Contract,Male,30-50,Yes,1,Month-to-Month,5
+0412-UCCNP,0,0.019104417,0.003937008,59.2,Paperless Billing,Male,<30,No,0,Two Year,55
+7395-XWZOY,0,0.47874457,0.3,55.0,Contract,Male,30-50,No,0,Month-to-Month,20
+6243-OZGFH,0,0.5781106,0.3452381,44.95,Contract,Female,30-50,No,0,Month-to-Month,23
+0013-MHZWF,0,0.1936648,0.125,69.4,Contract,Female,<30,No,1,Month-to-Month,9
+1216-JWVUX,0,0.055921126,0.003937008,75.5,Contract,Male,50+,Yes,1,Month-to-Month,25
+2043-WVTQJ,0,0.11871406,0.125,55.7,Contract,Male,50+,Yes,0,Month-to-Month,1
+4800-VHZKI,1,0.83060706,0.64,19.9,Contract,Female,50+,No,0,Month-to-Month,1
+2592-SEIFQ,1,0.6281059,0.3452381,24.75,Contract,Male,30-50,No,0,Month-to-Month,3
+2097-YVPKN,0,0.025142316,0.003937008,25.75,Multiple Lines,Male,50+,No,0,Two Year,65
+3604-WLABM,0,0.5929615,0.3452381,54.25,Contract,Female,30-50,No,0,Month-to-Month,10
+0311-QYWSS,0,0.43553382,0.3,49.45,Contract,Female,50+,No,0,Month-to-Month,6
+5012-YSPJJ,0,0.0021435176,0.0,54.35,Contract,Male,<30,Yes,1,Month-to-Month,31
+2585-KTFRE,0,0.81936723,0.64,70.45,Contract,Male,50+,No,1,Month-to-Month,1
+4138-NAXED,0,0.3767208,0.3,81.0,Contract,Male,50+,No,0,Month-to-Month,51
+3223-WZWJM,1,0.80559057,0.64,83.95,Contract,Male,30-50,No,0,Month-to-Month,26
+7273-TEFQD,1,0.94485724,0.8095238,41.15,Contract,Male,50+,No,0,Month-to-Month,3
+4000-VGMQP,0,0.016786363,0.003937008,78.95,Internet Type,Male,50+,Yes,1,One Year,38
+0014-BMAQU,0,0.005542059,0.0,84.65,Paperless Billing,Male,50+,Yes,0,Two Year,63
+5702-KVQRD,0,0.0036945338,0.0,82.55,Online Backup,Male,30-50,Yes,0,Two Year,71
+6339-TBELP,0,0.02956651,0.003937008,86.4,Online Security,Male,50+,No,0,Two Year,71
+9253-QXKBE,1,0.9819403,1.0,94.45,Contract,Male,50+,Yes,0,Month-to-Month,29
+0354-WYROK,1,0.9515014,0.9230769,98.9,Contract,Female,50+,Yes,0,Month-to-Month,31
+9761-XUJWD,0,0.5682985,0.3452381,65.6,Contract,Male,<30,No,0,Month-to-Month,5
+9720-JJJOR,0,0.02751999,0.003937008,60.3,Streaming Movies,Male,<30,Yes,0,One Year,41
+2107-FBPTK,0,0.13712418,0.125,104.1,Monthly Charge,Female,50+,No,0,Two Year,30
+1333-PBMXB,0,0.07217044,0.11594203,24.75,Payment Method,Female,30-50,Yes,1,One Year,54
+2703-AMTUL,0,0.0054719155,0.0,53.65,Internet Type,Male,30-50,Yes,1,One Year,36
+1401-FTHFQ,0,0.010046329,0.003937008,20.0,Paperless Billing,Male,50+,Yes,1,One Year,23
+4983-CCWMC,0,0.66423047,0.3452381,69.6,Contract,Male,30-50,No,0,Month-to-Month,3
+8873-TMKGR,0,0.015161,0.003937008,19.1,Device Protection Plan,Male,30-50,No,0,One Year,29
+5649-TJHOV,1,0.9161804,0.8095238,36.5,Contract,Male,50+,Yes,0,Month-to-Month,27
+6032-IGALN,1,0.8877276,0.7297297,25.1,Contract,Female,30-50,No,0,Month-to-Month,1
+5248-RPYWW,0,0.0029889825,0.0,90.15,Internet Type,Female,50+,Yes,1,Two Year,72
+3956-MGXOG,0,0.6820125,0.3452381,80.6,Contract,Female,50+,No,0,Month-to-Month,28
+6419-ZTTLE,0,0.018922454,0.003937008,20.75,Payment Method,Male,50+,Yes,0,One Year,23
+3757-NJYBX,1,0.8402823,0.64,106.35,Contract,Male,50+,Yes,0,Month-to-Month,32
+8739-QOTTN,0,0.2650294,0.125,20.35,Contract,Female,30-50,Yes,0,Month-to-Month,2
+2649-HWLYB,0,0.014887666,0.003937008,76.15,Payment Method,Male,30-50,Yes,0,Two Year,65
+5317-FLPJF,0,0.081891105,0.11594203,61.35,Streaming Music,Female,<30,No,0,Two Year,66
+9415-ZNBSX,0,0.0023222386,0.0,89.0,Payment Method,Female,30-50,Yes,1,Two Year,70
+5590-YRFJT,1,0.865763,0.64,24.45,Contract,Female,30-50,Yes,0,Month-to-Month,20
+9585-KKMFD,0,0.0021063725,0.0,20.0,Paperless Billing,Male,<30,Yes,1,Two Year,41
+4614-NUVZD,1,0.9459444,0.8095238,81.1,Contract,Female,50+,No,0,Month-to-Month,1
+5174-RNGBH,1,0.41252357,0.3,66.25,Contract,Female,<30,No,0,Month-to-Month,9
+2239-CGBUZ,0,0.037901085,0.003937008,60.5,Paperless Billing,Female,50+,Yes,0,One Year,51
+6194-HBGQN,0,0.11608749,0.125,81.15,Internet Type,Male,<30,No,0,One Year,51
+0696-UKTOX,0,0.34902647,0.2857143,54.15,Contract,Male,50+,No,1,Month-to-Month,23
+4598-XLKNJ,1,0.7416058,0.4,98.5,Contract,Female,50+,Yes,1,Month-to-Month,25
+9512-PHSMG,0,0.14541534,0.125,20.55,Contract,Female,<30,Yes,0,Month-to-Month,10
+2034-CGRHZ,1,0.95386976,0.9230769,102.95,Contract,Male,50+,No,0,Month-to-Month,24
+9261-WDCAF,0,0.5324405,0.3,0.0,Contract,Male,50+,No,0,Month-to-Month,3
+6907-FLBER,0,0.79813045,0.64,54.3,Contract,Male,50+,No,0,Month-to-Month,1
+2004-OCQXK,1,0.94365764,0.8095238,81.95,Contract,Female,30-50,No,0,Month-to-Month,1
+5875-YPQFJ,1,0.9407355,0.8095238,69.9,Contract,Male,50+,No,0,Month-to-Month,1
+6408-OTUBZ,0,0.25001636,0.125,104.55,Monthly Charge,Female,30-50,No,0,One Year,66
+8107-KNCIM,0,0.007065096,0.003937008,75.1,Premium Tech Support,Male,50+,Yes,0,Two Year,14
+5527-ACHSO,0,0.532078,0.3,70.5,Contract,Female,30-50,No,0,Month-to-Month,11
+0019-GFNTW,0,0.023557495,0.003937008,45.05,Payment Method,Female,30-50,No,0,Two Year,56
+4361-JEIVL,1,0.7784326,0.5185185,44.4,Contract,Male,<30,No,1,Month-to-Month,1
+0784-ZQJZX,0,0.0012775358,0.0,19.9,Internet Service,Male,<30,No,1,Two Year,72
+5196-WPYOW,0,0.026134038,0.003937008,60.05,Internet Type,Male,30-50,Yes,1,One Year,67
+4999-IEZLT,0,0.029248323,0.003937008,29.45,Online Security,Male,30-50,No,0,One Year,66
+9142-KZXOP,0,0.48907405,0.3,68.85,Contract,Male,30-50,No,0,Month-to-Month,44
+6900-RBKER,0,0.053919706,0.003937008,89.45,Online Security,Male,30-50,No,0,Two Year,52
+5899-OUVKV,0,0.8052302,0.64,94.5,Contract,Male,50+,No,0,Month-to-Month,31
+6719-FGEDO,0,0.06992987,0.11594203,97.0,Monthly Charge,Female,<30,Yes,0,Two Year,72
+9734-UYXQI,1,0.9407653,0.8095238,49.4,Contract,Female,<30,No,0,Month-to-Month,2
+9356-AXGMP,0,0.027588166,0.003937008,110.7,Monthly Charge,Male,50+,Yes,0,One Year,38
+9752-ZNQUT,0,0.8930826,0.7297297,48.6,Contract,Female,50+,No,0,Month-to-Month,1
+7241-AJHFS,0,0.24926485,0.125,87.65,Contract,Male,50+,No,0,Month-to-Month,32
+3199-XGZCY,0,0.8243716,0.64,75.25,Contract,Female,50+,No,0,Month-to-Month,8
+9046-JBFWA,0,0.03567581,0.003937008,19.15,Contract,Male,<30,No,1,Month-to-Month,27
+8455-HIRAQ,0,0.50299674,0.3,44.45,Contract,Female,50+,No,0,Month-to-Month,8
+6116-RFVHN,0,0.06098098,0.11594203,100.45,Monthly Charge,Female,<30,Yes,0,Month-to-Month,34
+3896-RCYYE,0,0.30374056,0.22222222,53.4,Contract,Female,50+,No,0,Month-to-Month,67
+8914-RBTSB,1,0.8736567,0.7297297,93.8,Contract,Male,50+,Yes,0,Month-to-Month,31
+3452-FLHYD,0,0.055419598,0.003937008,20.95,Payment Method,Male,30-50,Yes,0,One Year,25
+7083-YNSKY,1,0.20580119,0.125,25.4,Contract,Female,<30,No,0,Month-to-Month,15
+7979-CORPM,1,0.5238896,0.3,90.55,Contract,Male,30-50,No,0,Month-to-Month,24
+1480-IVEVR,0,0.22775246,0.125,81.6,Premium Tech Support,Male,50+,Yes,0,One Year,35
+4323-OHFOW,0,0.7374643,0.4,105.55,Monthly Charge,Female,50+,Yes,0,One Year,70
+9861-PDSZP,0,0.064682096,0.11594203,108.05,Monthly Charge,Female,<30,No,0,Two Year,72
+9248-OJYKK,1,0.98410505,1.0,76.45,Contract,Male,50+,No,0,Month-to-Month,1
+5159-YFPKQ,1,0.8693519,0.7297297,75.8,Contract,Female,30-50,No,0,Month-to-Month,2
+8065-QBYTO,0,0.12040442,0.125,99.65,Monthly Charge,Female,50+,No,0,One Year,71
+1934-SJVJK,1,0.56992227,0.3452381,20.15,Contract,Male,30-50,No,0,Month-to-Month,1
+9967-ATRFS,0,0.06912161,0.11594203,19.9,Contract,Female,30-50,No,0,Month-to-Month,19
+0082-OQIQY,0,0.6832468,0.3452381,94.2,Contract,Male,50+,No,0,Month-to-Month,29
+0531-ZZJWQ,0,0.047250852,0.003937008,74.0,Premium Tech Support,Male,50+,Yes,0,Two Year,55
+0274-JKUJR,0,0.01513291,0.003937008,0.0,Contract,Male,<30,Yes,1,Month-to-Month,7
+5294-CDGWY,1,0.61244375,0.3452381,59.3,Streaming Music,Male,50+,Yes,0,One Year,51
+9073-ZZIAY,0,0.0071762535,0.003937008,86.1,Streaming Music,Male,50+,Yes,0,Two Year,62
+1557-EMYVT,0,0.014894884,0.003937008,115.05,Monthly Charge,Female,<30,No,0,Two Year,43
+3855-ONCAR,0,0.07067664,0.11594203,78.9,Contract,Female,30-50,Yes,1,Month-to-Month,4
+2842-JTCCU,1,0.8128243,0.64,46.05,Contract,Male,<30,No,0,Month-to-Month,2
+5555-RNPGT,0,0.1627152,0.125,24.8,Contract,Male,50+,No,1,Month-to-Month,10
+2284-VFLKH,0,0.085044324,0.11594203,99.25,Monthly Charge,Male,<30,Yes,0,One Year,49
+6923-JHPMP,0,0.7514868,0.5185185,80.45,Contract,Female,30-50,No,0,Month-to-Month,2
+0868-VJRDR,0,0.41776773,0.3,104.05,Monthly Charge,Male,50+,Yes,0,Two Year,64
+8033-VCZGH,0,0.8291335,0.64,103.95,Monthly Charge,Male,<30,Yes,0,One Year,50
+2480-JZOSN,0,0.1541259,0.125,20.65,Contract,Female,50+,Yes,0,Month-to-Month,1
+8752-IMQOS,0,0.32901642,0.2857143,20.1,Device Protection Plan,Male,<30,Yes,0,One Year,5
+1248-DYXUB,0,0.0070692557,0.003937008,24.8,Multiple Lines,Male,30-50,Yes,1,Two Year,52
+5201-FRKKS,0,0.30548295,0.22222222,74.3,Contract,Male,50+,No,0,Month-to-Month,25
+7786-WBJYI,1,0.9328493,0.8095238,77.95,Contract,Female,30-50,No,0,Month-to-Month,4
+3378-AJRAO,0,0.010456077,0.003937008,24.85,Payment Method,Male,30-50,Yes,0,One Year,44
+2055-PDADH,1,0.9137599,0.8095238,70.4,Contract,Female,50+,No,0,Month-to-Month,3
+0107-YHINA,1,0.9529621,0.9230769,99.75,Contract,Male,50+,No,0,Month-to-Month,1
+6986-IXNDM,0,0.765126,0.5185185,92.9,Contract,Male,30-50,No,0,Month-to-Month,14
+0455-XFASS,0,0.36809093,0.2857143,69.55,Contract,Female,50+,Yes,1,Month-to-Month,3
+5183-KLYEM,0,0.05734237,0.11594203,112.75,Monthly Charge,Female,30-50,No,0,Two Year,72
+1636-NTNCO,0,0.05889066,0.11594203,50.95,Online Security,Male,50+,No,0,Two Year,4
+0378-CJKPV,0,0.10106618,0.125,112.1,Monthly Charge,Female,50+,Yes,0,Two Year,72
+4906-ZHGPK,0,0.060625788,0.11594203,70.7,Paperless Billing,Male,30-50,Yes,0,One Year,54
+7925-PNRGI,0,0.0038215546,0.0,81.3,Contract,Female,50+,Yes,1,Month-to-Month,45
+2683-BPJSO,1,0.73910636,0.4,84.45,Contract,Male,30-50,Yes,0,Month-to-Month,29
+3518-FSTWG,0,0.33519953,0.2857143,109.55,Monthly Charge,Male,50+,Yes,0,Two Year,72
+2580-ASVVY,0,0.038501147,0.003937008,45.4,Payment Method,Female,<30,Yes,0,Two Year,37
+6908-VVYHM,0,0.8429376,0.64,90.65,Contract,Male,50+,Yes,0,Month-to-Month,65
+2320-TZRRH,0,0.033197157,0.003937008,19.5,Device Protection Plan,Female,30-50,No,0,One Year,20
+6323-AYBRX,1,0.00718976,0.003937008,19.35,Device Protection Plan,Male,50+,No,0,Two Year,59
+1784-EZDKJ,0,0.1951451,0.125,106.8,Monthly Charge,Male,30-50,Yes,0,One Year,51
+9063-ZGTUY,1,0.019546868,0.003937008,19.4,Contract,Female,<30,Yes,0,Month-to-Month,61
+1971-DTCZB,0,0.0031800221,0.0,90.95,Streaming Music,Female,50+,Yes,0,Two Year,72
+0022-TCJCI,1,0.1686521,0.125,62.7,Premium Tech Support,Male,50+,No,0,One Year,45
+9509-MPYOD,0,0.03549797,0.003937008,20.75,Device Protection Plan,Female,30-50,No,0,One Year,35
+0139-IVFJG,0,0.20993596,0.125,90.35,Contract,Female,<30,Yes,0,Month-to-Month,2
+5153-RTHKF,0,0.23746952,0.125,85.35,Contract,Female,<30,No,0,Month-to-Month,34
+8645-KWHJO,0,0.7795643,0.5185185,55.0,Contract,Male,30-50,No,0,Month-to-Month,14
+6776-TLWOI,1,0.2879156,0.125,19.85,Contract,Male,<30,No,0,Month-to-Month,3
+2219-MVUSO,1,0.49720135,0.3,45.15,Contract,Male,50+,No,0,Month-to-Month,8
+4927-WWOOZ,0,0.9762048,1.0,91.45,Contract,Male,30-50,Yes,0,Month-to-Month,2
+4283-IVYCI,0,0.24823461,0.125,64.95,Contract,Male,30-50,No,0,Month-to-Month,9
+4806-DXQCE,0,0.007764051,0.003937008,113.65,Monthly Charge,Female,50+,Yes,0,Two Year,70
+8040-MNRTF,0,0.93340814,0.8095238,71.1,Contract,Female,30-50,No,0,Month-to-Month,1
+2504-DSHIH,0,0.5016725,0.3,86.8,Online Security,Male,50+,Yes,0,One Year,23
+1077-HUUJM,0,0.73431474,0.4,71.05,Contract,Female,30-50,No,1,Month-to-Month,7
+8605-ITULD,0,0.28611588,0.125,19.55,Contract,Female,<30,No,0,Month-to-Month,1
+6778-YSNIH,0,0.815162,0.64,59.0,Contract,Female,50+,No,0,Month-to-Month,2
+5351-QESIO,0,0.9423804,0.8095238,24.2,Contract,Male,50+,No,1,Month-to-Month,1
+4323-ELYYB,0,0.0019924918,0.0,20.0,Internet Service,Male,50+,Yes,1,One Year,13
+2108-YKQTY,1,0.47656676,0.3,50.7,Contract,Female,30-50,No,0,Month-to-Month,4
+4106-HADHQ,1,0.4751746,0.3,80.0,Streaming Music,Male,30-50,Yes,0,One Year,39
+8158-WPEZG,0,0.3436742,0.2857143,35.65,Contract,Male,<30,No,0,Month-to-Month,11
+7629-WFGLW,0,0.01786754,0.003937008,95.65,Monthly Charge,Female,50+,Yes,0,One Year,56
+1833-VGRUM,1,0.98938435,1.0,74.2,Contract,Female,50+,No,0,Month-to-Month,1
+5515-AKOAJ,1,0.6609301,0.3452381,100.1,Monthly Charge,Female,30-50,No,0,Month-to-Month,54
+3404-JNXAX,0,0.0015902482,0.0,80.75,Contract,Female,30-50,Yes,1,Month-to-Month,51
+7055-VKGDA,1,0.37919644,0.3,105.4,Monthly Charge,Male,30-50,No,0,One Year,54
+6563-VRERX,0,0.06619246,0.11594203,20.6,Device Protection Plan,Male,50+,Yes,0,One Year,33
+1548-ARAGG,0,0.032149848,0.003937008,58.5,Contract,Female,<30,Yes,1,Month-to-Month,4
+3148-AOIQT,0,0.0023410523,0.0,24.95,Multiple Lines,Female,<30,Yes,0,Two Year,69
+7727-SHVZV,0,0.34656864,0.2857143,19.5,Contract,Female,50+,No,0,Month-to-Month,9
+1428-IEDPR,0,0.3285347,0.2857143,109.3,Monthly Charge,Male,50+,No,0,Two Year,52
+2560-QTSBS,0,0.0015476391,0.0,23.3,Paperless Billing,Female,<30,Yes,1,One Year,72
+2080-CAZNM,0,0.92501056,0.8095238,104.4,Contract,Female,50+,No,0,Month-to-Month,41
+5228-EXCET,1,0.96498334,0.95,80.85,Contract,Male,30-50,No,0,Month-to-Month,13
+0235-KGSLC,1,0.9198522,0.8095238,85.55,Contract,Female,30-50,No,0,Month-to-Month,1
+9323-HGFWY,0,0.71091175,0.3452381,101.9,Monthly Charge,Female,50+,Yes,0,One Year,27
+0362-RAOQO,0,0.036399297,0.003937008,19.65,Device Protection Plan,Female,30-50,No,0,Two Year,40
+8821-XNHVZ,1,0.99589324,1.0,80.05,Contract,Female,50+,Yes,0,Month-to-Month,1
+2673-CXQEU,0,0.3362162,0.2857143,110.5,Monthly Charge,Female,50+,No,0,One Year,56
+3512-IZIKN,1,0.10257039,0.125,65.3,Online Backup,Female,50+,Yes,0,Two Year,70
+7508-DQAKK,0,0.04125404,0.003937008,86.4,Streaming Music,Female,<30,No,0,Two Year,64
+5360-XGYAZ,0,0.0034397282,0.0,65.65,Paperless Billing,Male,30-50,Yes,1,Two Year,72
+9552-TGUZV,0,0.07855467,0.11594203,75.0,Contract,Male,50+,Yes,0,Month-to-Month,8
+9470-RTWDV,0,0.011612141,0.003937008,82.0,Paperless Billing,Male,50+,Yes,1,One Year,26
+9448-REEVD,1,0.92019886,0.8095238,44.7,Contract,Male,<30,Yes,0,Month-to-Month,1
+9696-RMYBA,0,0.822988,0.64,80.1,Contract,Male,50+,No,0,Month-to-Month,5
+3995-WFCSM,0,0.6672848,0.3452381,60.85,Contract,Female,<30,No,0,Month-to-Month,2
+8270-RKSAP,0,0.817604,0.64,70.5,Contract,Male,30-50,No,0,Month-to-Month,9
+7764-BDPEE,0,0.118174896,0.125,20.85,Contract,Male,50+,No,1,Month-to-Month,3
+6103-BOCOU,0,0.6529175,0.3452381,80.7,Contract,Female,30-50,No,0,Month-to-Month,26
