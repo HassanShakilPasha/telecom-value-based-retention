@@ -1,0 +1,305 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{enumitem}
+\setlist{itemsep=1pt,topsep=2pt,parsep=0pt}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\color[HTML]{1F3A5F}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color[HTML]{1F3A5F}}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{9pt}{3pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black,citecolor=blue!50!black]{hyperref}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize AI2002 \textbar\ Group F26-11 \textbar\ Final Report}
+\fancyfoot[R]{\footnotesize Page \thepage}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\parindent}{0pt}
+
+% ---- fill in before submitting ----
+\newcommand{\applink}{\url{https://f26-11-retention.streamlit.app/}}
+\newcommand{\repolink}{https://github.com/HassanShakilPasha/telecom-value-based-retention}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\color[HTML]{1F3A5F} From Prediction to Prescription}\\[3pt]
+{\large\bfseries An Explainable AI Framework for Value-Based Customer Retention\\in the Telecom Sector}\\[6pt]
+AI2002 Artificial Intelligence, Track A (Research \& Development), Final Report\\[2pt]
+\textbf{Group F26-11:} Saqib Qazi, Hassan Shakil, Ammara Saleem\\[2pt]
+{\small Code: \url{\repolink}\ (branch \texttt{saqib-phase3}) \quad Hosted app: \applink}
+\end{center}
+
+\begin{abstract}
+\noindent Telecom operators lose revenue when customers churn, but a churn prediction alone does not say whom to contact, with which offer, or at what cost. We build an end-to-end framework that moves from prediction to prescription on the Maven Analytics telecom dataset (7,043 customers, 26.5\% churners). Three churn models (Logistic Regression, Random Forest, XGBoost) are compared under cross-validation and on a held-out test set; XGBoost is best (test ROC-AUC 0.908, PR-AUC 0.788). Its probabilities are calibrated (Brier score 0.124 to 0.108), combined with a customer-value estimate (CLV) in a cost-sensitive decision rule, explained with SHAP values grouped into actionable, behavioural and fixed drivers, and fed to a budget-constrained optimizer that picks customers and offers. Across 12 cost scenarios the cost-sensitive rule never underperformed a fixed 0.5 threshold, and the optimizer earned 8--20\% more net value than ranking by churn probability at the same budget. A fairness check of the optimizer's decisions shows fewer unnecessary offers to loyal customers than the classifier alone, but weaker coverage of low-risk groups such as customers with dependents. All dollar figures rest on assumed margins, offer costs and save rates, because the data contains no cost or intervention information. The pipeline is released as a reproducible notebook and a hosted Streamlit application.
+\end{abstract}
+
+\section{Introduction and Problem Definition}
+Acquiring a new telecom customer costs more than keeping an existing one, so operators run retention campaigns. Two weaknesses make most churn models hard to use for this. First, a model that ranks customers by churn risk ignores how much each customer is worth: a likely churner paying \$20 a month and an equally likely churner paying \$110 a month need different treatment. Second, a probability does not say \emph{why} a customer is at risk, so it cannot select the right offer. Our hypothesis is that combining calibrated churn probability, customer value and explanations in one decision framework gives better retention outcomes under a fixed budget than classification alone, and that it can be audited for fairness.
+
+Our teaching assistant approved this scope with one required modification: the methodology must define a cost-sensitive learning framework (CLV integrated with churn probability) and an optimization model that allocates the retention budget using the explainability outputs. Sections~\ref{sec:method} and~\ref{sec:results} implement exactly this.
+
+\textbf{Contributions.} (i) A leakage-aware churn modelling pipeline with calibrated probabilities; (ii) a transparent CLV proxy and cost-sensitive decision rule with sensitivity analysis; (iii) SHAP importance grouped by actionable driver and used to select offers; (iv) a knapsack-based budget optimizer; (v) a fairness audit of the \emph{decisions}, not just the classifier; (vi) a hosted interactive application.
+
+\section{Data}
+We use the Maven Analytics Telecom Customer Churn dataset: 7,043 customers with demographics, services, contract, billing and a status of \textit{Stayed}, \textit{Churned} or \textit{Joined}. Churn is the positive class; \textit{Joined} (customers who signed up shortly before the snapshot) is treated as not churned, although their outcome is unknown, which we revisit in Section~\ref{sec:errors}. The churn rate is 26.5\%. Churn category and churn reason columns are removed as they are only known after churn (leakage).
+
+\textbf{Preprocessing (Phase 2).} Structural missing values (for example no internet service) are filled consistently, nine features are engineered (revenue and charge ratios, tenure group, age band, dependents and referral flags, internet add-on count), numeric features are scaled and categoricals one-hot encoded. The data is split 70/15/15 with stratification (4,930 / 1,056 / 1,057 customers; 1,308 / 280 / 281 churners), seed 42. City and Zip Code were target-encoded, but the encoder was fitted and applied on the same rows, so it leaked labels (training AUC 0.87 and 0.81 against 0.54 and 0.55 on validation). Both columns are dropped, leaving 82 features.
+
+\section{Methodology and Architecture}\label{sec:method}
+Figure~\ref{fig:arch} shows the full pipeline. Each stage is described below.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  box/.style={rectangle,rounded corners=2pt,draw=blue!40!black,fill=blue!6,minimum width=32mm,minimum height=9mm,align=center,font=\scriptsize},
+  outbox/.style={rectangle,rounded corners=2pt,draw=orange!70!black,fill=orange!12,minimum width=32mm,minimum height=9mm,align=center,font=\scriptsize},
+  arr/.style={-{Stealth[length=2mm]},thick,blue!40!black}]
+\node[box] (raw) at (0,0) {Raw telecom data\\7,043 customers};
+\node[box] (prep) at (3.9,0) {Preprocessing\\stratified split 70/15/15};
+\node[box] (models) at (7.8,0) {Churn models\\LR, RF, XGBoost};
+\node[box] (cal) at (11.7,0) {Isotonic calibration\\of XGBoost output};
+\node[box] (offer) at (3.9,-1.6) {Offer selection\\per customer};
+\node[box] (shap) at (7.8,-1.6) {SHAP grouped\\by driver};
+\node[box] (clv) at (11.7,-1.6) {CLV proxy\\charge $\times$ margin $\times$ horizon};
+\node[box] (opt) at (7.8,-3.2) {Budget optimizer\\gain per dollar};
+\node[box] (fair) at (7.8,-4.8) {Fairness audit\\of decisions};
+\node[outbox] (app) at (11.7,-4.8) {Streamlit app\\contact list, curves};
+\draw[arr] (raw) -- (prep);
+\draw[arr] (prep) -- (models);
+\draw[arr] (models) -- (cal);
+\draw[arr] (cal) -- (clv);
+\draw[arr] (models) -- (shap);
+\draw[arr] (shap) -- (offer);
+\draw[arr] (offer.south) |- (opt.west);
+\draw[arr] (clv.south) |- (opt.east);
+\draw[arr] (opt) -- (fair);
+\draw[arr] (fair) -- (app);
+\end{tikzpicture}
+\caption{System architecture. Calibrated churn probability and CLV give the expected loss; SHAP picks the offer; the optimizer allocates the budget; fairness is audited on the resulting decisions; the app exposes everything interactively.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Churn models}
+Three models are trained on the 82 features: Logistic Regression (\texttt{class\_weight=balanced}, 2000 iterations), Random Forest (300 trees, minimum leaf size 5, balanced) and XGBoost (300 rounds, learning rate 0.05, depth 4, subsample and column sample 0.8, \texttt{scale\_pos\_weight}=2.77 \cite{chen2016xgboost}). Hyperparameter tuning was skipped by decision; the models share fixed, reasonable settings so differences reflect the method, not the search effort.
+
+\subsection{Calibration}
+Class weighting raises recall but inflates probabilities. Because later steps multiply probability by value, we fit an isotonic regression on the validation probabilities of the chosen XGBoost model and apply it to test probabilities. Isotonic regression is monotone, so ranking is preserved.
+
+\subsection{Customer value and the cost-sensitive rule}
+The dataset has no cost data, so customer lifetime value is a transparent proxy: $\mathrm{CLV}_i=\text{MonthlyCharge}_i\times m\times H$, with margin $m=0.30$ and horizon $H=12$ months (negative charges are clipped to zero). An offer costs $c$ and saves a would-be churner with probability $s$. Contacting customer $i$ is worthwhile when
+\begin{equation}
+P_i\cdot \mathrm{CLV}_i\cdot s > c ,
+\end{equation}
+so the break-even probability $c/(s\,\mathrm{CLV}_i)$ varies with customer value, which no single global threshold can express. Baseline settings are $c=\$20$, $s=0.30$.
+
+\subsection{Explainability: grouped SHAP and offer selection}
+SHAP values from TreeExplainer \cite{lundberg2017shap} are computed for the test set and summed per \emph{original} feature (42 groups), then labelled \emph{actionable} (contract, pricing, payment method, services, offers), \emph{behavioural} (tenure, referrals, usage and billing totals and ratios) or \emph{fixed} (age, gender, marital status, dependents, location). For each customer the actionable feature with the largest push toward churn is the main reason, and it selects the offer: contract incentive (cost \$30, save rate 0.35), price discount (\$40, 0.40) or service-bundle trial (\$10, 0.20).
+
+\subsection{Budget optimizer}
+With the offer fixed per customer, the expected net gain of contacting customer $i$ is $g_i=P_i\,\mathrm{CLV}_i\,s_i-c_i$. For a budget $B$ we solve
+\begin{equation}
+\max_{x\in\{0,1\}^n}\ \sum_i g_i x_i\quad\text{s.t.}\quad \sum_i c_i x_i\le B ,
+\end{equation}
+a 0/1 knapsack problem, greedily by gain per dollar $g_i/c_i$, stopping when the gain is non-positive. With offer costs of \$10 to \$40 against budgets of thousands of dollars, the greedy solution is close to optimal.
+
+\subsection{Fairness audit}
+For Gender, Age band, Marital status and Dependents we report, on the optimizer's decisions, the \emph{contact rate}, the \emph{reach rate} (share of a group's churners contacted; equal opportunity) and the \emph{waste rate} (share of its non-churners contacted; false-positive side of equalised odds). Group churn rates genuinely differ, so equal contact rates are not the goal.
+
+\section{Implementation and Workflow}
+The project follows the six course phases. Work is in a shared repository with \texttt{data/processed} (saved splits, raw-readable copies and metadata), \texttt{src} (configuration and preprocessing code), \texttt{Notebook/F26-11.ipynb} (modelling, evaluation, calibration, CLV, SHAP, optimizer and fairness), \texttt{models} (saved model files) and \texttt{app} (Streamlit app and its data). Python libraries: scikit-learn, XGBoost, SHAP, pandas, matplotlib and Streamlit. Models and the calibrator are saved in \texttt{models}: Logistic Regression, Random Forest and the isotonic calibrator with \texttt{joblib}, and XGBoost in its native JSON format (the scikit-learn wrapper could not be pickled). The notebook exports one row per test customer (calibrated and raw probability, monthly charge, main driver, group attributes, true label) to \texttt{app/customers.csv}; the app recomputes CLV, offers, the optimizer and fairness tables live from that file and the user's assumptions. Evaluation order was strict: cross-validation on training data, threshold analysis on validation data, and the test set only for final reporting.
+
+\section{Experimental Results}\label{sec:results}
+\subsection{Model comparison}
+Because churners are a minority, accuracy is secondary (predicting ``stays'' for everyone scores 73.5\%). Table~\ref{tab:cv} reports 5-fold stratified cross-validation, with a stratified random baseline, and Table~\ref{tab:test} the held-out test set.
+
+\begin{table}[H]
+\centering\small
+\caption{Random baseline (validation) and 5-fold cross-validation on the training split, mean $\pm$ standard deviation.}\label{tab:cv}
+\begin{tabular}{lcccccc}
+\toprule
+Model & ROC-AUC & PR-AUC & Precision & Recall & F1 & Brier\\
+\midrule
+Random guess & 0.496 & 0.264 & 0.259 & 0.257 & 0.258 & --\\
+Logistic Regression & 0.903$\pm$0.006 & 0.777$\pm$0.018 & 0.588$\pm$0.001 & 0.848$\pm$0.022 & 0.694$\pm$0.007 & 0.131$\pm$0.004\\
+Random Forest & 0.899$\pm$0.001 & 0.771$\pm$0.010 & 0.661$\pm$0.009 & 0.751$\pm$0.016 & 0.703$\pm$0.010 & 0.117$\pm$0.002\\
+XGBoost & \textbf{0.914}$\pm$0.005 & \textbf{0.808}$\pm$0.015 & 0.655$\pm$0.007 & 0.814$\pm$0.029 & \textbf{0.726}$\pm$0.015 & \textbf{0.113}$\pm$0.004\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Test-set results at threshold 0.5 with confusion-matrix counts.}\label{tab:test}
+\begin{tabular}{lcccccccrrrr}
+\toprule
+Model & ROC & PR & Prec. & Recall & F1 & Acc. & Brier & TN & FP & FN & TP\\
+\midrule
+Logistic Regression & 0.899 & 0.762 & 0.557 & 0.904 & 0.689 & 0.783 & 0.142 & 574 & 202 & 27 & 254\\
+Random Forest & 0.885 & 0.736 & 0.616 & 0.765 & 0.683 & 0.811 & 0.128 & 642 & 134 & 66 & 215\\
+XGBoost & \textbf{0.908} & \textbf{0.788} & 0.604 & 0.836 & \textbf{0.701} & 0.811 & \textbf{0.124} & 622 & 154 & 46 & 235\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All models are far above random. XGBoost leads on ROC-AUC, PR-AUC, F1 and Brier score in cross-validation and on test, and test results agree with cross-validation, so there is no sign of overfitting. A bootstrap of the test set (500 resamples) gives an XGBoost minus Random Forest PR-AUC difference of 0.051 (95\% interval 0.026 to 0.077) and an XGBoost minus Logistic Regression difference of 0.026 (interval 0.000 to 0.052): a reliable lead over the forest and a small, borderline one over the linear model. Logistic Regression and Random Forest swap places between splits and are statistically indistinguishable. The strength of the linear model is plausible: churn is dominated by a few near-monotone effects (contract type, tenure, services), which a linear model captures with 4,930 training rows, so trees add value mainly through interactions.
+
+\subsection{Calibration and thresholds}
+Before calibration, customers predicted at about 85\% risk churned only about 57\% (LR), 67\% (XGBoost) and 79\% (RF) of the time, and the mean XGBoost prediction was 36.8\% against 26.6\% actual. After isotonic calibration the mean is 27.8\%, the Brier score falls from 0.124 to 0.108 (no-skill level 0.195) and ROC-AUC changes only from 0.908 to 0.906. F1 is almost flat for thresholds 0.4 to 0.7 (0.686 to 0.695 on validation). The best-F1 threshold on validation (0.74) gives on test precision 0.744, recall 0.673 and F1 0.707, against 0.604, 0.836 and 0.701 at 0.5: false alarms fall from 154 to 65 and missed churners rise from 46 to 92. F1 therefore cannot choose the operating point; costs must.
+
+\subsection{Cost-sensitive decisions}
+Mean CLV is \$226, with churners worth more than stayers (\$261 against \$214); if nobody is contacted, the expected margin loss is about \$76,200 over the test set. Strategies are compared by realised net value: margin saved from contacted churners ($s\cdot\mathrm{CLV}$) minus the cost of every offer sent.
+
+\begin{table}[H]
+\centering\small
+\caption{Strategies on the test set ($c=\$20$, $s=0.30$).}\label{tab:strat}
+\begin{tabular}{lrrrr}
+\toprule
+Strategy & Contacted & Churners reached & Offer cost (\$) & Net value (\$)\\
+\midrule
+Contact nobody & 0 & 0 & 0 & 0\\
+Contact everyone & 1,057 & 281 & 21,140 & 884\\
+XGBoost threshold 0.5 & 389 & 235 & 7,780 & 11,159\\
+XGBoost threshold 0.74 & 254 & 189 & 5,080 & 10,625\\
+Cost-sensitive rule & 388 & 224 & 7,760 & \textbf{11,816}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Targeting creates the value: contacting everyone earns almost nothing. The cost-sensitive rule contacts about as many customers as the 0.5 threshold but chooses different ones, trading low-value risky customers for high-value ones, ending 6\% ahead of it and 11\% ahead of the F1-optimal threshold. Because $c$ and $s$ are assumptions, Table~\ref{tab:sens} varies them.
+
+\begin{table}[H]
+\centering\small
+\caption{Sensitivity of the cost-sensitive rule to offer cost $c$ and save rate $s$ (net value in \$).}\label{tab:sens}
+\begin{tabular}{rrrrrr}
+\toprule
+$c$ & $s$ & Contacted (rule) & Net (rule) & Net (thr.\ 0.5) & Gain\\
+\midrule
+10 & 0.2 & 440 & 9,141 & 8,736 & +405\\
+10 & 0.3 & 534 & 15,570 & 15,049 & +521\\
+10 & 0.5 & 622 & 29,486 & 27,675 & +1,811\\
+20 & 0.2 & 299 & 5,806 & 4,846 & +960\\
+20 & 0.3 & 388 & 11,816 & 11,159 & +657\\
+20 & 0.5 & 502 & 24,691 & 23,785 & +906\\
+40 & 0.2 & 146 & 1,741 & $-$2,934 & +4,675\\
+40 & 0.3 & 202 & 6,201 & 3,379 & +2,823\\
+40 & 0.5 & 352 & 17,845 & 16,005 & +1,840\\
+60 & 0.2 & 28 & $-$6 & $-$10,714 & +10,708\\
+60 & 0.3 & 146 & 2,612 & $-$4,401 & +7,013\\
+60 & 0.5 & 228 & 11,794 & 8,225 & +3,569\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The rule beats the fixed threshold in all 12 scenarios, and its advantage grows with offer cost, because the fixed threshold ignores cost. At $c=60$, $s=0.2$ it contacts only 28 customers and breaks even while the fixed threshold loses \$10,714: the rule learns when not to spend.
+
+\subsection{Explainability results}
+Actionable features carry 45.5\% of total SHAP importance, behavioural 31.3\% and fixed 23.2\%. Contract is the largest driver (1.11), followed by Number of Referrals (0.74), Monthly Charge (0.34), Number of Dependents (0.33), Tenure (0.25), Marital status (0.22), Age (0.20), Payment Method (0.19), the monthly-to-total-revenue ratio (0.17) and Online Security (0.16); see Figure~\ref{fig:res}(b). Latitude, Longitude and Population rank surprisingly high (0.11 to 0.14) without an obvious causal story, so we treat them as non-actionable and possible proxies. Among the 388 customers the rule would contact, the main actionable driver is Contract for 305 (79\%), Monthly Charge for 65 (17\%) and Online Security, Streaming Music or Internet Type for 18: most of the retention problem is month-to-month customers, followed by price-sensitive ones. Importance describes the model, not causes; offers in the data were not randomised.
+
+\subsection{Budget optimization}
+Table~\ref{tab:opt} and Figure~\ref{fig:res}(a) compare the optimizer with contacting customers in order of raw churn probability, using the same offers and budget. The optimizer is better at every budget (about 8\% to 20\% more net value) with the largest relative edge at small budgets. Returns diminish: the first \$1,000 yields \$2,489 and the last \$2,000 about \$1,200. All budgets up to \$8,000 were fully spent, so the saturation point was not reached.
+
+\begin{table}[H]
+\centering\small
+\caption{Budget optimizer against ranking by probability (net value in \$ on the test set).}\label{tab:opt}
+\begin{tabular}{rrrrrr}
+\toprule
+Budget & Contacted (opt.) & Net (opt.) & Contacted (prob.) & Net (prob.) & Gain\\
+\midrule
+1,000 & 33 & 2,489 & 33 & 2,147 & +342\\
+2,000 & 67 & 4,760 & 67 & 3,967 & +793\\
+4,000 & 132 & 8,015 & 133 & 7,178 & +837\\
+6,000 & 198 & 10,636 & 197 & 9,822 & +814\\
+8,000 & 269 & 11,828 & 259 & 10,689 & +1,139\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.97\textwidth]{fig_a.png}
+\caption{(a) Net value against budget for the optimizer and for ranking by probability. (b) Top ten SHAP feature groups coloured by category.}\label{fig:res}
+\end{figure}
+
+\section{Error Analysis and Key Insights}\label{sec:errors}
+\textbf{Where the classifier fails} (XGBoost, threshold 0.5): 154 false alarms and 46 missed churners. Month-to-month customers produce 132 of the false alarms (the model flags 62\% of them while 44\% churn) and fibre customers 89. Recall is 0.92 in the first year of tenure but 0.59 beyond 48 months (precision 0.46); DSL has the lowest precision (0.39). Two-year contracts hold only about 4 churners in test, so the model cannot be judged there. Missed churners look like loyal customers (mean tenure 34 months against 16 for caught churners, 63\% month-to-month against 92\%, more referrals, lower bills), while false alarms look like churners (mean tenure 20 months, 72 dollars per month), so the available features cannot separate them; better features, such as service or complaint history, would help more than a more complex model.
+
+\textbf{Label limitation.} 44 of the 154 false alarms (29\%) are \textit{Joined} customers, whose outcome was unknown at the snapshot and who were labelled as not churned; the model flags 56\% of them against 16\% of \textit{Stayed} customers. Without them precision would be about 0.68 (235/345, derived from counts) instead of 0.604, so reported precision is conservative.
+
+\textbf{Key insights.}
+\begin{itemize}
+\item Ranking quality is good and a linear baseline is competitive; XGBoost is best but by small margins.
+\item Class weighting distorts probabilities (it multiplies the learned odds by roughly the class weight, 2.77 here), so calibration is required before combining probability with value.
+\item F1 is flat across thresholds, but cost breaks the tie, and a per-customer break-even probability beats any global threshold.
+\item Value-aware allocation consistently beats risk-only ranking, and the advantage is robust across cost assumptions.
+\item Most actionable risk is contractual (month-to-month) or price-related, which maps directly to concrete offers.
+\end{itemize}
+
+\section{Fairness Analysis}
+Table~\ref{tab:fair} reports the optimizer's decisions at budget \$6,000.
+
+\begin{table}[H]
+\centering\small
+\caption{Fairness of optimizer decisions at $B=\$6{,}000$.}\label{tab:fair}
+\begin{tabular}{llrcccc}
+\toprule
+Attribute & Group & Customers & Churn rate & Contact & Reach & Waste\\
+\midrule
+Gender & Female & 539 & 0.263 & 0.167 & 0.507 & 0.045\\
+ & Male & 518 & 0.268 & 0.208 & 0.568 & 0.077\\
+Age & under 30 & 213 & 0.221 & 0.141 & 0.468 & 0.048\\
+ & 30--50 & 382 & 0.225 & 0.141 & 0.453 & 0.051\\
+ & 50+ & 462 & 0.320 & 0.247 & 0.608 & 0.076\\
+Married & No & 547 & 0.331 & 0.229 & 0.519 & 0.085\\
+ & Yes & 510 & 0.196 & 0.143 & 0.570 & 0.039\\
+Dependents & None & 828 & 0.326 & 0.238 & 0.559 & 0.082\\
+ & Yes & 229 & 0.048 & 0.004 & 0.000 & 0.005\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Waste gaps are smaller than for the Phase~4 classifier: the marital-status gap falls from 23 points (32\% against 9\%) to 4.6, the dependents gap from 22.5 to 7.7 and the gender gap from 6.1 to 3.2 (the rules and budgets differ, so the comparison is directional). Reach gaps are the concern. Customers with dependents receive one offer out of 229 and none of their roughly 11 churners are reached, and the age reach gap is 15.5 points (0.608 for 50+ against 0.453 for 30--50). The gender contact ratio is 0.80, on the four-fifths guideline. Efficiency and equal opportunity conflict here: an expected-value optimizer concentrates offers where gain per dollar is highest, which reduces waste but leaves low-risk groups uncovered. A per-group minimum-reach constraint could be added at some cost in total value; we did not run it. Subgroups are small and no gap has a confidence interval, so all fairness findings are indicative.
+
+\section{Challenges Faced}
+\begin{itemize}
+\item \textbf{Target-encoding leak.} Fitting and transforming City and Zip Code on the same rows leaked labels (training AUC 0.87 against 0.54 on validation). We detected it by comparing train and validation AUC per feature and dropped both columns; a proper cross-fitted encoder remains future work.
+\item \textbf{XGBoost compatibility.} Feature names containing \texttt{<} (for example \texttt{Age\_Band\_<30}) raised an error and were renamed; the fitted scikit-learn wrapper could not be pickled, so the model is stored in XGBoost's JSON format.
+\item \textbf{Imbalanced classes and distorted probabilities.} Class weights improve recall but inflate probabilities, which required calibration and made accuracy a poor metric.
+\item \textbf{Few churners and small subgroups.} About 280 churners per split and tens in some segments make segment and fairness results noisy; we used cross-validation, a bootstrap and explicit caveats.
+\item \textbf{Label quality.} \textit{Joined} customers have unknown outcomes; some negative Monthly Charge values (15 in test) were clipped.
+\item \textbf{No cost or intervention data.} Margin, horizon, offer costs and save rates are assumptions, handled by sensitivity analysis and an interactive app where users set them.
+\item \textbf{Environment and tooling.} Jupyter from Anaconda versus a separate Python install, working-directory dependent imports, notebook copies diverging, and merge conflicts on a shared branch were resolved by launching Jupyter from the repository's notebook folder and pulling before pushing.
+\end{itemize}
+
+\section{Limitations and Future Work}
+Dollar results depend on assumptions; conclusions about direction held across 12 scenarios, but the optimizer's offer parameters were not varied and the value horizon is fixed. Everything is evaluated on one test split; with intervention data one could estimate real save rates and uplift. Explanations show what drives the model, not causal effects. Future work: cross-fitted target encoding, hyperparameter tuning, uplift modelling, a minimum-reach fairness constraint, and a richer lifetime-value model with churn hazard over time.
+
+\section{Instructions to Run and Reproduce}
+\begin{enumerate}
+\item Clone the repository with \texttt{git clone} from\\ \url{\repolink}\\ and check out branch \texttt{saqib-phase3}.
+\item Install Python 3.10+ and the libraries: \texttt{pip install pandas numpy scikit-learn xgboost shap matplotlib joblib streamlit jupyter}.
+\item Launch Jupyter \emph{from the \texttt{Notebook} folder} (so the repository root is its parent) and run \texttt{Notebook/F26-11.ipynb} with Restart \& Run All. The splits are loaded from \texttt{data/processed}; the seed is 42. The last cells write \texttt{models/} and \texttt{app/customers.csv}.
+\item Run the app locally: \texttt{cd app \&\& streamlit run app.py}. The hosted version is at \applink.
+\item Load the saved models: call \texttt{XGBClassifier().load\_model()} on \texttt{models/xgboost.json}, and \texttt{joblib.load()} on \texttt{models/isotonic\_calibrator.pkl} (likewise the other \texttt{.pkl} files).
+\end{enumerate}
+Default app settings (budget \$6,000, margin 0.30, horizon 12 months) reproduce 198 contacted customers and a realised net value of \$10,636.
+
+\begin{thebibliography}{9}
+\bibitem{chen2016xgboost} T.~Chen and C.~Guestrin. XGBoost: A scalable tree boosting system. In \emph{Proc.\ KDD}, 2016.
+\bibitem{lundberg2017shap} S.~M. Lundberg and S.-I. Lee. A unified approach to interpreting model predictions. In \emph{Advances in Neural Information Processing Systems}, 2017.
+\end{thebibliography}
+
+\end{document}
