@@ -14,13 +14,21 @@ def load_data():
     return pd.read_csv(DATA_PATH)
 
 
-def allocate_by_value(gain, cost, budget):
-    # greedy knapsack: best expected gain per dollar first, stop when gain <= 0 or budget is used up
-    order = np.argsort(-(gain / cost))
+def compute_clv(monthly_charge: np.ndarray, margin: float, horizon: int) -> np.ndarray:
+    """Estimate customer lifetime value over the horizon, clipping negative charges to zero."""
+    return np.clip(np.asarray(monthly_charge, dtype=float), 0.0, None) * margin * horizon
+
+
+def allocate_by_value(gain: np.ndarray, cost: np.ndarray, budget: float) -> np.ndarray:
+    """Greedy 0/1 knapsack: select positive-gain offers by expected gain per dollar within budget."""
     chosen = np.zeros(len(gain), dtype=bool)
+    if budget <= 0 or len(gain) == 0:
+        return chosen
+    gain_per_dollar = np.where(cost > 0, gain / np.where(cost > 0, cost, 1.0), -np.inf)
+    order = np.argsort(-gain_per_dollar)
     spent = 0.0
     for j in order:
-        if gain[j] <= 0:
+        if gain[j] <= 0 or cost[j] <= 0:
             break
         if spent + cost[j] <= budget:
             chosen[j] = True
@@ -28,12 +36,16 @@ def allocate_by_value(gain, cost, budget):
     return chosen
 
 
-def allocate_by_probability(prob, cost, budget):
-    # baseline: highest churn probability first until the budget is used up
-    order = np.argsort(-prob)
+def allocate_by_probability(prob: np.ndarray, cost: np.ndarray, budget: float) -> np.ndarray:
+    """Baseline allocator: select highest churn-probability customers until the budget is spent."""
     chosen = np.zeros(len(prob), dtype=bool)
+    if budget <= 0 or len(prob) == 0:
+        return chosen
+    order = np.argsort(-prob)
     spent = 0.0
     for j in order:
+        if cost[j] <= 0:
+            continue
         if spent + cost[j] <= budget:
             chosen[j] = True
             spent += cost[j]
@@ -57,7 +69,7 @@ c_bundle = st.sidebar.number_input("Service bundle trial: cost ($)", 1, 200, 10)
 s_bundle = st.sidebar.slider("Service bundle trial: save rate", 0.05, 0.80, 0.20, step=0.05)
 
 # ---------------- per-customer economics ----------------
-clv = df["monthly_charge"].values * margin * horizon
+clv = compute_clv(df["monthly_charge"].values, margin, horizon)
 prob = df["churn_prob"].values
 prob_raw = df["churn_prob_raw"].values
 y = df["churned"].values
